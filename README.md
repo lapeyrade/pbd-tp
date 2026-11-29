@@ -43,7 +43,7 @@ démarche à celle du corrigé. Les trois CSV sont inclus.
 | 2. Préparation et exploration | [TP 02. Assembler et explorer les données](TP02-assembler-et-explorer.ipynb) | Une table jointe, une exploration avec `describe()` et `pairplot()`, puis une synthèse générée depuis Python. |
 | 3. Modélisation | [TP 03. Choisir ce que le modèle doit apprendre](TP03-poser-un-probleme-de-modelisation.ipynb) | Des modèles de référence et un premier calcul de la MAE, de la RMSE, de la MAPE et du F1-score. |
 | 4. Évaluation | [TP 04. Comparer des classifieurs et fixer un seuil](TP04-evaluer-les-classifieurs.ipynb) | Une comparaison ROC et un seuil selon le coût des erreurs. |
-| 5. Apprentissage supervisé | [TP 05. Entraîner, sélectionner et évaluer les modèles](TP05-entrainer-et-evaluer.ipynb) | Des modèles choisis sur validation et évalués sur test, ainsi qu’une lecture globale et locale des variables du classifieur. |
+| 5. Apprentissage supervisé | [TP 05. Entraîner, sélectionner et évaluer les modèles](TP05-entrainer-et-evaluer.ipynb) | Un chemin dans un arbre de décision, une comparaison avec la régression logistique et une évaluation des choix figés sur le test. |
 | 6. Apprentissage non supervisé | [TP 06. Explorer des groupes sans utiliser les départs](TP06-segmenter-les-profils.ipynb) | Des segmentations comparées avec k-means, Ward et une méthode mixte. |
 
 ## Données
