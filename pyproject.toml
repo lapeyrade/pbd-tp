@@ -1,0 +1,28 @@
+[project]
+name = "pbd-tp"
+version = "1.0.0"
+description = "Python pour l’analyse de données RH chez Novaligne Conseil"
+requires-python = ">=3.13.18,<3.14"
+dependencies = [
+  "ipykernel",
+  "matplotlib",
+  "numpy",
+  "openpyxl",
+  "pandas",
+  "scikit-learn",
+  "scipy",
+  "seaborn>=0.13.2",
+]
+
+[dependency-groups]
+dev = ["ruff", "ty", "rumdl", "nbclient", "nbformat"]
+
+[tool.uv]
+default-groups = []
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint.per-file-ignores]
+# Les énoncés préchargent les outils que les participants utiliseront dans leurs réponses.
+"./TP*.ipynb" = ["F401"]

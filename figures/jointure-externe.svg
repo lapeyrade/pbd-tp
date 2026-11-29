@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="267" viewBox="0 0 840 267" role="img" aria-labelledby="titre texte">
+<title id="titre">Une jointure externe révèle les clés orphelines</title>
+<desc id="texte">Deux petits fichiers fictifs ont trois clés au total. 10 est dans les deux fichiers, 23 à gauche seulement et 42 à droite seulement.</desc>
+<path d="M0 0H840V267H0Z" fill="#ffffff"/>
+<g font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+<text x="30" y="43" fill="#16364b" font-size="25" font-weight="700" text-anchor="start">Une jointure externe révèle les clés orphelines</text>
+<text x="38" y="90" fill="#166d66" font-size="18" font-weight="700" text-anchor="start">SIRH</text>
+<text x="288" y="90" fill="#166d66" font-size="18" font-weight="700" text-anchor="start">Évaluations</text>
+<text x="533" y="90" fill="#166d66" font-size="18" font-weight="700" text-anchor="start">Résultat</text>
+<line x1="37" y1="144" x2="804" y2="144" stroke="#d5e0e3" stroke-width="1" stroke-linecap="round"/>
+<text x="39" y="130" fill="#16364b" font-size="21" font-weight="650" text-anchor="start">10</text>
+<text x="290" y="130" fill="#16364b" font-size="21" font-weight="650" text-anchor="start">10</text>
+<text x="533" y="130" fill="#16364b" font-size="21" font-weight="650" text-anchor="start">10</text>
+<circle cx="606" cy="124" r="4" fill="#166d66"/>
+<text x="624" y="130" fill="#166d66" font-size="18" font-weight="650" text-anchor="start">both</text>
+<line x1="37" y1="187" x2="804" y2="187" stroke="#d5e0e3" stroke-width="1" stroke-linecap="round"/>
+<text x="39" y="173" fill="#16364b" font-size="21" font-weight="650" text-anchor="start">23</text>
+<text x="290" y="173" fill="#16364b" font-size="21" font-weight="650" text-anchor="start"></text>
+<text x="533" y="173" fill="#16364b" font-size="21" font-weight="650" text-anchor="start">23</text>
+<circle cx="606" cy="167" r="4" fill="#9b421d"/>
+<text x="624" y="173" fill="#9b421d" font-size="18" font-weight="650" text-anchor="start">left_only</text>
+<line x1="37" y1="230" x2="804" y2="230" stroke="#d5e0e3" stroke-width="1" stroke-linecap="round"/>
+<text x="39" y="216" fill="#16364b" font-size="21" font-weight="650" text-anchor="start"></text>
+<text x="290" y="216" fill="#16364b" font-size="21" font-weight="650" text-anchor="start">42</text>
+<text x="533" y="216" fill="#16364b" font-size="21" font-weight="650" text-anchor="start">42</text>
+<circle cx="606" cy="210" r="4" fill="#9b421d"/>
+<text x="624" y="216" fill="#9b421d" font-size="18" font-weight="650" text-anchor="start">right_only</text>
+<text x="38" y="252" fill="#526b78" font-size="15" font-weight="400" text-anchor="start">Exemple fictif après normalisation des identifiants.</text>
+</g>
+</svg>

@@ -1,0 +1,1471 @@
+id_employee,age,genre,statut_marital,departement,poste,niveau_poste,revenu_mensuel,distance_domicile,niveau_etudes,domaine_etudes,anciennete_entreprise
+483,40,F,Marié,Consulting,Consultant,1,2213,10,4,Sciences de la vie,7
+2009,33,F,Marié,Consulting,Responsable comptes santé,2,4878,15,2,Santé,9
+1207,33,M,Marié,Ressources humaines,Chargé RH,1,3600,2,3,Ressources humaines,5
+1383,34,F,Célibataire,Consulting,Responsable comptes santé,2,6687,2,4,Études techniques,14
+564,29,M,Marié,Consulting,Directeur de l’innovation,3,11935,3,4,Santé,10
+214,58,F,Marié,Consulting,Consultant R&D,1,3346,9,3,Santé,1
+369,25,M,Divorcé,Consulting,Responsable comptes santé,2,4000,5,2,Sciences de la vie,6
+271,38,M,Marié,Consulting,Directeur des opérations,2,6553,2,4,Sciences de la vie,1
+992,33,M,Célibataire,Commercial,Responsable d’équipe,4,17444,17,3,Sciences de la vie,10
+1876,30,M,Célibataire,Commercial,Commercial,1,1081,9,3,Santé,1
+1680,20,M,Célibataire,Commercial,Commercial,1,2728,9,1,Sciences de la vie,2
+1522,29,M,Célibataire,Consulting,Consultant R&D,1,2362,1,4,Études techniques,9
+754,43,M,Marié,Commercial,Responsable commercial,2,6804,15,3,Sciences de la vie,2
+985,39,M,Célibataire,Commercial,Responsable commercial,3,7880,2,5,Sciences de la vie,8
+1246,44,F,Marié,Consulting,Consultant R&D,1,2011,2,1,Sciences de la vie,10
+1516,32,M,Célibataire,Consulting,Responsable d’équipe,3,11244,10,3,Santé,5
+118,46,M,Célibataire,Commercial,Responsable commercial,3,9619,9,2,Santé,9
+1434,27,M,Marié,Consulting,Consultant,1,2099,11,1,Sciences de la vie,5
+1179,30,M,Marié,Commercial,Responsable commercial,2,6578,10,3,Marketing,10
+527,25,F,Célibataire,Commercial,Responsable commercial,2,4487,4,2,Sciences de la vie,5
+1631,37,M,Marié,Consulting,Directeur des opérations,2,5768,19,3,Sciences de la vie,4
+15,29,F,Célibataire,Consulting,Consultant,2,4193,15,2,Sciences de la vie,9
+366,29,M,Marié,Commercial,Responsable commercial,2,6644,2,3,Santé,0
+648,30,M,Marié,Commercial,Commercial,1,2033,12,4,Sciences de la vie,1
+1143,29,F,Divorcé,Consulting,Consultant R&D,1,3291,10,3,Sciences de la vie,7
+956,26,M,Célibataire,Commercial,Responsable commercial,2,4294,1,3,Santé,7
+522,54,M,Marié,Consulting,Directeur de l’innovation,5,19406,5,2,Santé,4
+656,37,M,Marié,Commercial,Responsable commercial,2,9602,2,3,Marketing,3
+987,47,M,Divorcé,Consulting,Directeur des opérations,2,5067,16,4,Santé,19
+119,40,M,Marié,Consulting,Responsable comptes santé,4,13503,1,4,Sciences de la vie,22
+179,51,M,Célibataire,Consulting,Directeur des opérations,3,10650,8,4,Sciences de la vie,4
+650,31,M,Divorcé,Commercial,Responsable commercial,2,4233,13,4,Santé,3
+1866,43,F,Marié,Consulting,Responsable d’équipe,5,19392,6,3,Santé,16
+1719,45,F,Célibataire,Consulting,Directeur de l’innovation,4,16704,28,2,Études techniques,21
+52,33,F,Marié,Commercial,Responsable commercial,2,5376,1,3,Sciences de la vie,5
+101,45,M,Marié,Consulting,Directeur de l’innovation,3,13245,6,4,Autre,0
+216,34,F,Marié,Commercial,Commercial,1,2231,2,4,Marketing,4
+128,24,F,Marié,Commercial,Responsable commercial,2,4999,3,2,Autre,3
+1787,37,M,Marié,Commercial,Responsable commercial,2,4189,9,2,Marketing,5
+258,51,F,Célibataire,Consulting,Responsable comptes santé,4,13734,3,3,Santé,7
+84,55,F,Divorcé,Consulting,Responsable d’équipe,4,14756,8,3,Santé,5
+204,35,M,Marié,Commercial,Responsable commercial,3,7295,1,5,Marketing,10
+1458,39,F,Célibataire,Consulting,Consultant,1,3646,2,3,Sciences de la vie,1
+1310,39,M,Célibataire,Consulting,Consultant R&D,1,3904,23,3,Santé,5
+1010,35,M,Divorcé,Consulting,Consultant,1,3743,14,4,Autre,4
+491,50,M,Célibataire,Consulting,Responsable comptes santé,3,10496,10,3,Études techniques,4
+832,40,M,Célibataire,Consulting,Consultant,2,5094,16,4,Santé,1
+4,37,M,Célibataire,Consulting,Consultant,1,2090,2,2,Autre,0
+1225,44,M,Célibataire,Consulting,Consultant R&D,2,4541,29,4,Autre,20
+1700,37,M,Divorcé,Commercial,Responsable commercial,2,9525,1,4,Santé,6
+1241,30,M,Marié,Consulting,Consultant R&D,1,3579,1,3,Santé,11
+1710,36,F,Célibataire,Commercial,Commercial,2,4502,2,4,Sciences de la vie,13
+19,28,M,Célibataire,Consulting,Consultant,1,2028,24,3,Sciences de la vie,4
+282,38,M,Marié,Consulting,Responsable comptes santé,2,6673,29,1,Santé,1
+1161,37,F,Divorcé,Consulting,Responsable comptes santé,2,5731,25,2,Santé,6
+1598,40,F,Marié,Commercial,Responsable commercial,2,4639,14,2,Sciences de la vie,5
+896,29,F,Divorcé,Commercial,Commercial,1,2800,1,3,Santé,3
+531,39,M,Divorcé,Consulting,Responsable d’équipe,5,19197,1,1,Sciences de la vie,21
+575,46,M,Marié,Consulting,Directeur de l’innovation,4,17861,2,3,Sciences de la vie,3
+1461,31,F,Célibataire,Ressources humaines,Chargé RH,1,2109,8,2,Santé,3
+1835,38,F,Marié,Commercial,Commercial,2,5405,2,4,Marketing,4
+909,39,F,Marié,Ressources humaines,Chargé RH,2,5204,2,3,Sciences de la vie,5
+813,52,F,Marié,Consulting,Consultant,2,3149,11,4,Sciences de la vie,5
+976,52,M,Marié,Consulting,Responsable d’équipe,4,17099,1,2,Sciences de la vie,9
+81,59,F,Célibataire,Commercial,Responsable commercial,3,7637,25,3,Sciences de la vie,21
+1612,45,M,Marié,Commercial,Responsable commercial,2,4385,26,3,Marketing,10
+595,48,F,Marié,Commercial,Responsable commercial,2,4051,2,5,Marketing,9
+1658,34,F,Divorcé,Consulting,Consultant R&D,2,5433,3,3,Sciences de la vie,11
+986,40,F,Célibataire,Commercial,Responsable commercial,4,13194,24,3,Sciences de la vie,1
+1888,45,F,Marié,Consulting,Directeur des opérations,2,5906,25,2,Sciences de la vie,9
+107,38,F,Divorcé,Consulting,Consultant R&D,2,5329,6,3,Santé,13
+1605,22,F,Marié,Consulting,Consultant R&D,1,2814,26,2,Autre,4
+148,54,F,Célibataire,Ressources humaines,Responsable d’équipe,4,17328,26,3,Ressources humaines,5
+170,49,F,Marié,Consulting,Directeur des opérations,2,6567,20,4,Santé,15
+1646,24,F,Célibataire,Consulting,Consultant R&D,1,3760,2,1,Études techniques,6
+533,30,F,Célibataire,Commercial,Responsable commercial,2,6577,12,3,Études techniques,5
+147,34,M,Célibataire,Consulting,Consultant,2,6074,7,3,Sciences de la vie,9
+230,38,F,Célibataire,Commercial,Responsable commercial,2,8686,1,4,Sciences de la vie,8
+623,37,F,Célibataire,Consulting,Directeur des opérations,3,7491,1,3,Études techniques,6
+377,28,M,Marié,Consulting,Consultant R&D,1,2070,9,3,Santé,5
+1751,27,F,Célibataire,Consulting,Consultant R&D,1,3445,8,3,Santé,6
+45,24,M,Marié,Consulting,Consultant R&D,1,2293,1,3,Santé,2
+507,24,F,Divorcé,Commercial,Responsable commercial,2,4260,10,4,Marketing,5
+1006,38,M,Marié,Consulting,Consultant R&D,1,2684,10,1,Santé,2
+984,35,M,Divorcé,Commercial,Responsable commercial,3,7823,3,4,Sciences de la vie,10
+1798,33,M,Marié,Consulting,Consultant R&D,1,3143,8,4,Sciences de la vie,10
+826,35,F,Célibataire,Consulting,Consultant R&D,1,2506,1,4,Sciences de la vie,2
+458,27,F,Marié,Commercial,Responsable commercial,2,6214,8,4,Marketing,8
+848,26,F,Marié,Consulting,Consultant R&D,1,2366,5,2,Santé,8
+1088,38,F,Marié,Consulting,Responsable comptes santé,3,8823,17,1,Sciences de la vie,19
+1387,28,M,Marié,Commercial,Responsable commercial,2,4724,26,3,Sciences de la vie,5
+1576,48,F,Marié,Consulting,Consultant R&D,1,2367,15,4,Autre,8
+1628,40,F,Marié,Consulting,Directeur des opérations,3,10435,15,3,Sciences de la vie,18
+286,36,F,Célibataire,Consulting,Consultant,1,2153,18,1,Santé,8
+70,35,M,Marié,Consulting,Responsable comptes santé,3,9884,11,2,Santé,4
+1563,38,M,Marié,Ressources humaines,Chargé RH,2,6077,10,4,Ressources humaines,6
+558,40,F,Marié,Commercial,Responsable d’équipe,5,18041,2,4,Sciences de la vie,20
+1371,27,M,Célibataire,Commercial,Responsable commercial,2,5071,2,1,Sciences de la vie,6
+1760,38,F,Marié,Consulting,Consultant,1,2468,2,2,Santé,6
+749,29,M,Célibataire,Commercial,Commercial,1,2642,10,3,Sciences de la vie,1
+422,58,M,Divorcé,Consulting,Responsable comptes santé,2,5660,1,4,Sciences de la vie,5
+325,33,M,Marié,Consulting,Consultant,1,2436,14,3,Santé,5
+1361,40,M,Marié,Consulting,Consultant,1,2387,1,4,Sciences de la vie,4
+1754,30,M,Divorcé,Commercial,Responsable commercial,3,7140,15,2,Marketing,7
+140,59,F,Marié,Ressources humaines,Responsable d’équipe,5,18844,2,4,Ressources humaines,3
+773,38,M,Marié,Consulting,Consultant R&D,1,3057,2,5,Santé,1
+1761,31,M,Marié,Commercial,Responsable commercial,3,8161,16,4,Marketing,1
+2027,29,M,Marié,Consulting,Consultant R&D,1,4787,1,4,Santé,2
+791,52,M,Marié,Consulting,Consultant R&D,1,4258,19,4,Santé,4
+1180,40,F,Marié,Consulting,Consultant R&D,2,4422,26,2,Santé,1
+273,38,M,Marié,Consulting,Directeur des opérations,2,6261,29,3,Études techniques,7
+96,32,M,Marié,Consulting,Consultant R&D,2,6220,1,3,Sciences de la vie,10
+1529,35,F,Célibataire,Consulting,Responsable comptes santé,3,8606,16,3,Sciences de la vie,11
+476,26,M,Marié,Commercial,Responsable commercial,2,5296,1,3,Sciences de la vie,8
+497,27,M,Divorcé,Consulting,Consultant,1,3816,1,2,Santé,5
+647,24,F,Marié,Consulting,Consultant,1,2886,7,3,Sciences de la vie,6
+852,44,M,Célibataire,Consulting,Responsable comptes santé,2,5933,4,3,Santé,5
+384,26,F,Divorcé,Consulting,Directeur des opérations,2,6397,1,3,Sciences de la vie,6
+961,31,F,Marié,Consulting,Responsable comptes santé,2,5855,12,3,Santé,9
+245,38,F,Célibataire,Consulting,Consultant,1,2288,9,2,Sciences de la vie,2
+1053,26,M,Marié,Consulting,Consultant R&D,1,2042,2,3,Sciences de la vie,3
+845,35,M,Célibataire,Consulting,Directeur des opérations,3,10221,7,3,Autre,8
+1497,29,M,Divorcé,Commercial,Responsable commercial,2,8620,19,3,Sciences de la vie,10
+941,31,M,Marié,Commercial,Commercial,1,2329,7,4,Sciences de la vie,7
+1549,33,M,Marié,Consulting,Consultant,2,5207,28,4,Sciences de la vie,15
+1188,43,F,Célibataire,Commercial,Responsable commercial,2,5346,9,3,Marketing,4
+1427,31,F,Célibataire,Commercial,Commercial,1,1359,1,4,Sciences de la vie,1
+1937,38,F,Divorcé,Consulting,Consultant R&D,2,2133,8,3,Santé,20
+738,50,M,Marié,Commercial,Commercial,1,3875,8,4,Marketing,2
+1880,36,F,Marié,Commercial,Responsable commercial,2,5673,10,4,Études techniques,10
+250,53,F,Divorcé,Consulting,Directeur des opérations,2,4450,13,2,Santé,4
+1217,46,M,Marié,Consulting,Directeur de l’innovation,5,19081,15,2,Sciences de la vie,4
+1,41,F,Célibataire,Commercial,Responsable commercial,2,5993,1,2,Sciences de la vie,6
+73,33,F,Célibataire,Consulting,Directeur de l’innovation,3,13458,1,2,Sciences de la vie,15
+972,45,M,Marié,Consulting,Consultant,2,4447,4,2,Sciences de la vie,9
+1938,58,F,Marié,Commercial,Responsable d’équipe,4,17875,21,3,Sciences de la vie,1
+2061,36,M,Marié,Consulting,Consultant,2,2571,23,2,Santé,5
+1602,46,M,Célibataire,Commercial,Responsable d’équipe,4,17567,1,4,Sciences de la vie,26
+1034,55,M,Marié,Consulting,Responsable comptes santé,2,6385,18,4,Santé,8
+701,20,M,Célibataire,Consulting,Consultant R&D,1,1009,10,1,Santé,1
+1980,54,F,Célibataire,Consulting,Directeur des opérations,2,4440,10,3,Santé,5
+981,53,M,Divorcé,Commercial,Responsable d’équipe,4,14852,2,2,Santé,17
+1011,31,F,Marié,Consulting,Directeur des opérations,2,4148,1,1,Sciences de la vie,4
+1868,29,M,Célibataire,Consulting,Consultant R&D,1,2439,24,2,Sciences de la vie,1
+1834,28,F,Marié,Consulting,Consultant R&D,1,3591,1,3,Santé,3
+1309,32,M,Marié,Consulting,Consultant,2,4883,7,2,Sciences de la vie,10
+145,51,F,Célibataire,Consulting,Responsable comptes santé,3,7484,1,4,Santé,13
+1082,28,M,Célibataire,Consulting,Responsable comptes santé,3,8722,24,2,Études techniques,10
+1392,41,F,Divorcé,Consulting,Consultant R&D,2,5467,22,3,Sciences de la vie,6
+2015,38,F,Marié,Consulting,Directeur de l’innovation,3,13206,10,3,Santé,18
+1845,45,F,Marié,Commercial,Responsable commercial,2,5154,2,4,Sciences de la vie,8
+1644,48,M,Marié,Consulting,Responsable d’équipe,4,15202,4,5,Santé,2
+239,30,M,Divorcé,Consulting,Consultant,2,3072,9,3,Santé,12
+1440,37,M,Célibataire,Consulting,Consultant,1,3500,5,2,Études techniques,6
+1714,24,M,Marié,Ressources humaines,Chargé RH,1,1555,22,1,Ressources humaines,1
+1886,35,F,Marié,Consulting,Directeur des opérations,2,4788,16,2,Autre,3
+1483,57,M,Marié,Consulting,Consultant R&D,2,4900,1,2,Sciences de la vie,12
+1032,59,F,Célibataire,Consulting,Directeur des opérations,4,13726,2,3,Sciences de la vie,5
+293,27,F,Célibataire,Commercial,Responsable commercial,2,9981,20,3,Sciences de la vie,7
+669,21,M,Célibataire,Commercial,Commercial,1,3447,22,1,Études techniques,3
+1278,55,M,Divorcé,Consulting,Responsable comptes santé,4,13577,8,1,Santé,33
+1060,38,M,Marié,Consulting,Consultant R&D,1,2821,3,4,Autre,2
+1709,29,F,Marié,Consulting,Consultant,1,2974,9,4,Santé,5
+102,37,M,Célibataire,Consulting,Directeur de l’innovation,3,13664,7,4,Santé,5
+657,20,F,Célibataire,Consulting,Consultant R&D,1,2836,1,3,Sciences de la vie,1
+86,45,M,Divorcé,Consulting,Consultant R&D,3,9724,7,3,Sciences de la vie,1
+16,31,M,Divorcé,Consulting,Consultant R&D,1,2911,26,1,Sciences de la vie,5
+612,33,F,Divorcé,Consulting,Directeur de l’innovation,4,16184,1,5,Santé,6
+1390,39,M,Marié,Commercial,Responsable commercial,2,6120,21,4,Sciences de la vie,5
+200,41,M,Marié,Consulting,Consultant,1,2238,9,4,Sciences de la vie,5
+2007,22,M,Célibataire,Consulting,Consultant R&D,1,3375,1,2,Sciences de la vie,3
+492,40,M,Marié,Commercial,Responsable commercial,2,6380,22,2,Marketing,6
+1448,41,M,Marié,Consulting,Consultant R&D,1,2127,5,5,Santé,4
+347,42,F,Célibataire,Consulting,Consultant R&D,2,6545,17,2,Sciences de la vie,3
+1642,44,M,Marié,Ressources humaines,Chargé RH,2,5743,1,5,Ressources humaines,10
+2051,40,F,Marié,Consulting,Consultant R&D,1,2001,2,4,Santé,5
+259,52,M,Marié,Consulting,Responsable d’équipe,5,19999,1,4,Sciences de la vie,33
+12,38,M,Célibataire,Consulting,Directeur des opérations,3,9526,23,3,Sciences de la vie,9
+2012,40,M,Marié,Consulting,Consultant,1,2406,1,4,Sciences de la vie,1
+1623,21,M,Célibataire,Consulting,Consultant R&D,1,3117,5,1,Santé,2
+1927,28,M,Marié,Commercial,Responsable commercial,2,6834,1,2,Sciences de la vie,7
+1560,33,M,Marié,Commercial,Responsable commercial,2,6392,8,4,Sciences de la vie,2
+2025,36,F,Divorcé,Consulting,Directeur des opérations,2,5131,4,2,Sciences de la vie,4
+1830,54,F,Marié,Consulting,Consultant R&D,2,6854,7,4,Santé,7
+1537,31,F,Célibataire,Consulting,Consultant R&D,1,4084,3,3,Sciences de la vie,7
+331,32,M,Célibataire,Consulting,Consultant,1,3730,1,3,Sciences de la vie,3
+1573,38,M,Marié,Consulting,Directeur des opérations,2,4855,2,3,Santé,5
+466,41,M,Célibataire,Consulting,Directeur des opérations,2,6032,6,3,Santé,5
+1336,55,F,Marié,Consulting,Responsable d’équipe,5,19187,2,2,Santé,19
+591,42,M,Marié,Consulting,Consultant,1,2093,5,2,Autre,2
+733,27,M,Divorcé,Consulting,Directeur des opérations,3,8793,10,2,Sciences de la vie,9
+80,50,F,Divorcé,Consulting,Directeur de l’innovation,5,18740,7,2,Santé,27
+242,33,M,Célibataire,Consulting,Consultant R&D,1,2500,2,3,Sciences de la vie,3
+709,38,F,Célibataire,Commercial,Responsable commercial,2,4028,7,4,Marketing,7
+88,35,M,Marié,Consulting,Consultant R&D,1,2194,1,3,Santé,3
+1121,28,F,Divorcé,Consulting,Directeur des opérations,3,7655,3,3,Santé,9
+1441,56,F,Marié,Consulting,Consultant R&D,1,2066,1,2,Sciences de la vie,3
+1307,39,F,Divorcé,Consulting,Responsable d’équipe,4,17123,13,4,Santé,19
+1722,41,M,Marié,Ressources humaines,Chargé RH,2,6430,4,3,Ressources humaines,3
+1763,30,M,Marié,Consulting,Responsable comptes santé,2,5294,16,3,Sciences de la vie,7
+367,31,M,Marié,Consulting,Responsable comptes santé,2,5582,23,3,Santé,9
+428,33,F,Marié,Consulting,Responsable d’équipe,3,11878,5,4,Sciences de la vie,10
+662,38,F,Célibataire,Consulting,Consultant R&D,1,2619,1,1,Sciences de la vie,0
+244,46,F,Divorcé,Commercial,Responsable commercial,3,10453,1,2,Marketing,24
+587,31,M,Marié,Consulting,Responsable comptes santé,3,9824,20,3,Sciences de la vie,1
+1853,32,M,Célibataire,Commercial,Responsable commercial,2,4648,10,4,Marketing,0
+1582,38,M,Marié,Commercial,Responsable commercial,2,9924,14,3,Sciences de la vie,9
+840,49,F,Marié,Commercial,Responsable commercial,3,7654,11,3,Marketing,9
+600,35,M,Marié,Commercial,Responsable commercial,2,4717,1,3,Marketing,11
+1028,35,M,Divorcé,Consulting,Consultant,1,3917,10,3,Autre,3
+691,35,M,Célibataire,Consulting,Consultant R&D,2,6646,6,4,Sciences de la vie,17
+1614,36,F,Marié,Consulting,Directeur des opérations,2,4663,12,4,Sciences de la vie,3
+864,45,M,Divorcé,Commercial,Responsable commercial,3,10761,9,3,Marketing,5
+834,45,F,Célibataire,Consulting,Consultant R&D,1,2274,2,3,Sciences de la vie,1
+473,48,F,Marié,Commercial,Responsable d’équipe,3,12504,29,1,Santé,0
+792,26,F,Divorcé,Consulting,Consultant,1,4364,1,2,Sciences de la vie,2
+1587,35,F,Célibataire,Consulting,Responsable comptes santé,2,6142,10,4,Santé,5
+379,21,M,Célibataire,Consulting,Consultant R&D,1,3230,3,2,Santé,3
+346,29,M,Célibataire,Consulting,Consultant R&D,1,2340,15,3,Sciences de la vie,6
+548,30,F,Célibataire,Consulting,Directeur des opérations,2,6091,2,3,Sciences de la vie,5
+1193,19,M,Célibataire,Consulting,Consultant R&D,1,2552,9,2,Sciences de la vie,1
+578,54,F,Célibataire,Consulting,Consultant,2,3780,8,4,Sciences de la vie,1
+1219,24,F,Marié,Consulting,Consultant,1,2210,17,2,Sciences de la vie,1
+404,42,F,Marié,Commercial,Responsable commercial,4,13525,26,3,Marketing,20
+1401,52,F,Marié,Consulting,Directeur des opérations,4,13247,28,2,Santé,5
+1081,51,M,Marié,Consulting,Consultant R&D,1,2461,4,4,Sciences de la vie,10
+599,41,M,Célibataire,Commercial,Responsable commercial,2,6230,10,2,Sciences de la vie,14
+28,34,F,Célibataire,Consulting,Directeur de l’innovation,3,11994,7,4,Sciences de la vie,12
+49,35,F,Marié,Commercial,Commercial,1,2014,2,3,Marketing,2
+766,29,M,Divorcé,Commercial,Commercial,1,2297,10,3,Marketing,2
+895,31,M,Marié,Consulting,Consultant R&D,1,2356,11,4,Sciences de la vie,6
+386,53,M,Marié,Consulting,Directeur de l’innovation,4,17584,3,4,Santé,5
+1042,36,F,Célibataire,Consulting,Consultant,1,2743,16,4,Sciences de la vie,17
+137,20,F,Célibataire,Consulting,Consultant,1,2926,6,3,Sciences de la vie,1
+560,26,F,Divorcé,Consulting,Consultant R&D,1,2886,23,3,Sciences de la vie,3
+1173,24,M,Célibataire,Consulting,Consultant,1,3597,24,3,Santé,4
+862,53,F,Marié,Commercial,Responsable commercial,3,10934,7,2,Marketing,5
+2062,39,M,Marié,Consulting,Responsable comptes santé,3,9991,6,1,Santé,7
+1857,46,M,Divorcé,Consulting,Directeur des opérations,3,8578,2,2,Sciences de la vie,9
+1251,31,M,Marié,Consulting,Responsable comptes santé,2,6833,11,2,Santé,6
+2068,34,M,Marié,Consulting,Consultant,2,4404,8,3,Santé,4
+734,41,M,Marié,Ressources humaines,Responsable d’équipe,5,19189,1,3,Ressources humaines,22
+1653,25,M,Divorcé,Consulting,Directeur des opérations,2,5206,2,1,Sciences de la vie,7
+901,53,F,Célibataire,Consulting,Directeur de l’innovation,4,14275,23,4,Sciences de la vie,12
+1693,26,M,Célibataire,Consulting,Consultant,1,2570,7,3,Santé,7
+1292,42,F,Marié,Consulting,Consultant R&D,2,2372,7,4,Santé,1
+359,32,M,Marié,Consulting,Consultant,1,2794,7,3,Sciences de la vie,5
+1317,50,F,Marié,Consulting,Directeur de l’innovation,4,16880,28,3,Sciences de la vie,3
+645,25,M,Marié,Commercial,Commercial,1,2096,13,1,Santé,7
+1824,58,M,Divorcé,Commercial,Responsable d’équipe,4,16291,2,3,Santé,16
+1486,28,M,Marié,Commercial,Commercial,1,2909,1,3,Études techniques,3
+1334,42,M,Marié,Consulting,Responsable d’équipe,4,17861,2,1,Sciences de la vie,20
+462,31,F,Célibataire,Consulting,Directeur des opérations,3,7143,7,4,Santé,11
+606,45,M,Marié,Commercial,Responsable commercial,2,4805,2,3,Autre,8
+1004,30,F,Marié,Consulting,Consultant R&D,1,2132,22,3,Sciences de la vie,5
+568,57,M,Divorcé,Commercial,Responsable d’équipe,4,14118,29,3,Marketing,1
+397,36,M,Célibataire,Consulting,Consultant R&D,2,4485,3,3,Études techniques,8
+332,39,F,Divorcé,Consulting,Consultant,1,2232,1,4,Santé,3
+1117,45,F,Marié,Commercial,Responsable commercial,2,5593,9,4,Sciences de la vie,15
+775,34,F,Divorcé,Consulting,Directeur des opérations,2,5121,8,5,Sciences de la vie,0
+932,39,M,Marié,Consulting,Consultant,1,2404,6,3,Santé,2
+1737,39,M,Marié,Consulting,Consultant,2,6472,1,3,Sciences de la vie,9
+60,34,M,Célibataire,Commercial,Responsable commercial,2,4568,23,4,Marketing,9
+905,50,M,Divorcé,Consulting,Responsable d’équipe,4,17924,2,4,Sciences de la vie,31
+1101,33,F,Célibataire,Consulting,Consultant R&D,2,4508,29,4,Santé,13
+1827,47,F,Divorcé,Consulting,Directeur des opérations,3,10333,4,3,Sciences de la vie,22
+1350,35,M,Célibataire,Consulting,Consultant R&D,2,4249,4,4,Sciences de la vie,9
+487,46,F,Marié,Consulting,Directeur des opérations,2,5258,7,4,Santé,1
+995,33,F,Célibataire,Consulting,Consultant R&D,1,3452,13,1,Sciences de la vie,3
+129,28,M,Marié,Commercial,Responsable commercial,2,4221,4,3,Santé,5
+434,27,F,Célibataire,Consulting,Consultant R&D,1,2478,5,3,Sciences de la vie,4
+441,30,F,Marié,Consulting,Consultant R&D,2,5775,28,2,Santé,10
+912,29,F,Divorcé,Consulting,Consultant,1,2532,7,1,Santé,4
+869,28,M,Divorcé,Ressources humaines,Chargé RH,1,4936,8,2,Santé,5
+1124,46,M,Marié,Commercial,Responsable d’équipe,4,17465,3,1,Marketing,12
+741,28,F,Célibataire,Consulting,Consultant R&D,1,2216,1,2,Sciences de la vie,7
+1375,40,F,Divorcé,Consulting,Responsable comptes santé,2,6377,2,1,Santé,12
+621,34,M,Célibataire,Commercial,Responsable commercial,2,5337,21,4,Sciences de la vie,10
+1237,36,F,Divorcé,Consulting,Directeur des opérations,3,10252,1,3,Études techniques,7
+838,34,F,Célibataire,Consulting,Consultant R&D,1,2553,16,4,Sciences de la vie,5
+1013,54,F,Marié,Consulting,Directeur des opérations,3,10739,17,3,Études techniques,10
+856,35,F,Célibataire,Consulting,Consultant R&D,1,2559,27,1,Santé,6
+393,38,M,Divorcé,Consulting,Responsable comptes santé,2,5745,23,4,Sciences de la vie,2
+479,36,F,Célibataire,Commercial,Responsable commercial,2,6653,1,5,Santé,1
+1581,26,F,Marié,Consulting,Consultant R&D,1,2061,3,3,Sciences de la vie,1
+1601,35,M,Marié,Consulting,Consultant,1,2690,7,2,Sciences de la vie,1
+1412,35,M,Célibataire,Consulting,Directeur des opérations,3,9362,18,2,Sciences de la vie,2
+655,27,F,Divorcé,Consulting,Consultant R&D,1,2187,6,4,Santé,5
+451,43,F,Marié,Consulting,Responsable comptes santé,3,9985,7,3,Sciences de la vie,1
+1164,35,M,Célibataire,Ressources humaines,Chargé RH,1,4323,8,4,Études techniques,5
+720,24,F,Célibataire,Commercial,Responsable commercial,2,4577,3,2,Sciences de la vie,2
+223,57,M,Divorcé,Consulting,Responsable comptes santé,3,9439,24,2,Sciences de la vie,5
+58,41,F,Marié,Consulting,Directeur de l’innovation,5,19545,12,3,Études techniques,22
+2014,39,M,Célibataire,Consulting,Consultant R&D,2,4108,24,1,Sciences de la vie,7
+364,28,M,Célibataire,Consulting,Consultant,1,3485,2,4,Sciences de la vie,0
+249,50,M,Marié,Consulting,Consultant,1,3690,1,3,Santé,3
+1908,36,M,Marié,Commercial,Responsable commercial,2,5507,17,2,Marketing,4
+1826,35,M,Marié,Consulting,Consultant,1,2705,23,4,Santé,5
+881,35,F,Divorcé,Consulting,Consultant R&D,1,2022,25,4,Sciences de la vie,10
+994,29,F,Célibataire,Consulting,Consultant R&D,1,2404,10,3,Sciences de la vie,0
+1249,29,F,Divorcé,Consulting,Consultant R&D,1,3760,1,3,Sciences de la vie,3
+815,50,M,Marié,Consulting,Directeur de l’innovation,4,17639,2,3,Santé,4
+1210,41,M,Divorcé,Consulting,Consultant R&D,1,2107,5,2,Sciences de la vie,1
+184,30,M,Marié,Ressources humaines,Chargé RH,2,6347,9,3,Ressources humaines,11
+336,45,M,Marié,Consulting,Responsable d’équipe,5,19202,1,3,Autre,24
+918,58,M,Divorcé,Consulting,Consultant,1,2380,2,1,Sciences de la vie,1
+387,42,M,Marié,Commercial,Responsable commercial,2,4907,1,1,Sciences de la vie,20
+1718,26,M,Marié,Consulting,Consultant,1,2305,17,4,Santé,3
+1319,52,M,Célibataire,Commercial,Responsable commercial,3,8446,5,3,Sciences de la vie,8
+1525,39,F,Célibataire,Consulting,Directeur des opérations,3,8376,6,3,Sciences de la vie,2
+1177,26,M,Marié,Consulting,Consultant,1,4420,3,4,Santé,8
+1035,41,F,Divorcé,Consulting,Directeur de l’innovation,5,19973,7,1,Sciences de la vie,21
+1615,34,M,Divorcé,Consulting,Directeur des opérations,2,4724,10,4,Sciences de la vie,9
+951,32,F,Marié,Consulting,Consultant,1,2332,1,3,Sciences de la vie,3
+1494,24,M,Célibataire,Consulting,Consultant,1,3172,9,3,Santé,0
+1422,54,F,Célibataire,Consulting,Directeur de l’innovation,4,17328,1,3,Santé,20
+546,52,F,Marié,Consulting,Responsable d’équipe,4,16555,4,2,Sciences de la vie,5
+78,32,M,Marié,Consulting,Directeur des opérations,2,6162,1,3,Santé,9
+241,56,F,Divorcé,Consulting,Consultant R&D,1,4257,8,3,Sciences de la vie,2
+269,35,F,Célibataire,Consulting,Consultant,2,4425,2,3,Santé,6
+1254,59,F,Célibataire,Commercial,Responsable commercial,2,5171,3,3,Sciences de la vie,6
+1264,29,F,Divorcé,Consulting,Directeur de l’innovation,4,16124,1,3,Sciences de la vie,7
+315,29,M,Célibataire,Consulting,Consultant R&D,1,2389,18,1,Santé,4
+803,38,F,Célibataire,Consulting,Directeur des opérations,2,5980,2,4,Sciences de la vie,15
+1968,53,M,Célibataire,Commercial,Responsable commercial,3,10448,24,4,Sciences de la vie,2
+2053,29,M,Marié,Consulting,Consultant,2,4025,13,2,Autre,4
+1829,40,F,Divorcé,Consulting,Responsable comptes santé,2,4448,12,3,Sciences de la vie,7
+97,36,F,Marié,Consulting,Consultant,1,3038,6,3,Sciences de la vie,1
+579,34,M,Divorcé,Consulting,Consultant R&D,1,2768,2,4,Sciences de la vie,7
+1118,52,M,Célibataire,Consulting,Responsable comptes santé,3,10445,7,4,Sciences de la vie,8
+764,27,F,Célibataire,Consulting,Responsable comptes santé,2,6811,7,3,Santé,7
+664,48,F,Marié,Consulting,Responsable d’équipe,4,15402,1,4,Sciences de la vie,3
+925,47,F,Célibataire,Commercial,Commercial,1,3294,2,4,Sciences de la vie,3
+2024,36,F,Marié,Commercial,Responsable commercial,3,7644,3,3,Santé,9
+820,47,F,Marié,Consulting,Responsable d’équipe,4,16752,2,2,Autre,26
+940,58,F,Divorcé,Consulting,Responsable comptes santé,3,10552,5,3,Études techniques,6
+421,38,F,Marié,Consulting,Directeur de l’innovation,3,12061,25,2,Sciences de la vie,10
+1803,42,M,Marié,Consulting,Responsable comptes santé,2,5538,13,3,Santé,0
+569,50,M,Marié,Consulting,Responsable d’équipe,4,17046,29,4,Sciences de la vie,27
+724,38,F,Célibataire,Consulting,Responsable comptes santé,2,7625,1,4,Sciences de la vie,9
+22,22,M,Divorcé,Consulting,Consultant,1,2935,16,2,Santé,1
+772,32,M,Marié,Consulting,Consultant,2,5309,24,4,Sciences de la vie,10
+556,38,M,Marié,Consulting,Consultant,1,1702,2,2,Sciences de la vie,1
+373,36,M,Marié,Consulting,Consultant,1,3210,6,3,Sciences de la vie,15
+417,39,M,Divorcé,Consulting,Responsable comptes santé,3,9613,1,3,Santé,18
+1961,38,M,Célibataire,Commercial,Commercial,1,2858,1,3,Sciences de la vie,1
+1650,29,M,Célibataire,Commercial,Responsable commercial,2,5869,10,3,Santé,5
+1641,40,F,Célibataire,Consulting,Directeur des opérations,3,7945,16,3,Sciences de la vie,4
+543,52,M,Marié,Consulting,Directeur des opérations,3,7969,3,3,Santé,5
+1586,29,M,Célibataire,Consulting,Consultant,1,4723,3,1,Santé,10
+1269,19,F,Célibataire,Consulting,Consultant R&D,1,2994,25,3,Sciences de la vie,1
+1423,58,F,Marié,Consulting,Directeur de l’innovation,5,19701,1,3,Santé,9
+68,44,F,Divorcé,Commercial,Responsable commercial,2,5454,1,5,Marketing,4
+714,27,F,Divorcé,Commercial,Responsable commercial,2,4647,3,1,Santé,6
+158,43,M,Marié,Commercial,Responsable d’équipe,4,16959,26,2,Sciences de la vie,25
+1471,44,M,Célibataire,Consulting,Consultant,1,3162,5,3,Sciences de la vie,5
+467,47,M,Célibataire,Commercial,Commercial,2,2976,4,1,Santé,0
+616,41,F,Célibataire,Consulting,Responsable comptes santé,2,6811,2,4,Autre,8
+1948,31,M,Divorcé,Consulting,Consultant R&D,1,3065,3,2,Santé,4
+1228,46,M,Divorcé,Consulting,Directeur des opérations,2,7379,2,4,Études techniques,6
+1331,31,F,Célibataire,Commercial,Commercial,1,2302,1,3,Sciences de la vie,3
+802,37,F,Divorcé,Consulting,Consultant R&D,1,2782,10,1,Sciences de la vie,5
+622,26,M,Célibataire,Consulting,Consultant,1,2340,24,3,Études techniques,1
+1411,37,F,Célibataire,Consulting,Consultant,1,3629,11,3,Santé,3
+169,22,M,Marié,Consulting,Consultant,1,2523,2,1,Études techniques,2
+1288,44,M,Divorcé,Consulting,Responsable d’équipe,5,19190,4,2,Sciences de la vie,25
+502,34,M,Célibataire,Commercial,Responsable commercial,2,5304,19,3,Marketing,5
+39,33,M,Célibataire,Consulting,Consultant,1,2496,2,3,Santé,1
+811,23,M,Marié,Consulting,Consultant,1,1601,6,3,Sciences de la vie,0
+977,58,M,Célibataire,Consulting,Consultant R&D,1,2479,2,3,Études techniques,1
+704,35,M,Marié,Consulting,Consultant,1,1281,3,3,Sciences de la vie,1
+1739,32,M,Marié,Commercial,Responsable commercial,3,9610,19,3,Sciences de la vie,4
+521,40,F,Marié,Consulting,Consultant,2,3448,2,3,Santé,1
+1780,21,M,Célibataire,Commercial,Commercial,1,2679,7,1,Marketing,1
+439,32,F,Célibataire,Consulting,Consultant R&D,2,5055,2,4,Santé,7
+493,31,M,Célibataire,Consulting,Consultant R&D,1,2657,9,4,Sciences de la vie,2
+1252,31,F,Célibataire,Consulting,Responsable comptes santé,2,6812,24,3,Santé,10
+614,18,M,Célibataire,Commercial,Commercial,1,1878,5,3,Marketing,0
+584,33,M,Divorcé,Consulting,Consultant,1,3408,10,1,Santé,4
+1553,45,M,Divorcé,Consulting,Responsable comptes santé,3,7441,1,4,Études techniques,10
+1969,54,F,Marié,Consulting,Consultant R&D,2,2897,9,2,Sciences de la vie,4
+1797,35,M,Célibataire,Commercial,Responsable commercial,2,5813,27,3,Sciences de la vie,10
+1108,33,M,Célibataire,Consulting,Consultant R&D,1,2313,25,3,Santé,2
+486,37,F,Marié,Consulting,Consultant,1,3452,10,3,Santé,5
+11,30,M,Divorcé,Consulting,Consultant,1,2693,24,1,Sciences de la vie,1
+1027,27,F,Marié,Consulting,Directeur des opérations,2,4227,2,4,Sciences de la vie,3
+2054,29,F,Célibataire,Consulting,Consultant R&D,1,3785,28,4,Santé,5
+850,27,M,Marié,Consulting,Consultant R&D,1,1706,3,3,Santé,0
+780,33,M,Célibataire,Consulting,Consultant R&D,1,2686,1,4,Autre,10
+431,49,F,Célibataire,Consulting,Responsable comptes santé,4,13964,1,2,Études techniques,7
+1995,38,M,Marié,Commercial,Responsable commercial,2,4440,1,4,Sciences de la vie,15
+684,45,F,Marié,Commercial,Responsable commercial,2,4286,26,4,Sciences de la vie,1
+1918,26,M,Marié,Consulting,Consultant,1,2544,6,3,Autre,7
+470,42,M,Divorcé,Ressources humaines,Chargé RH,1,2696,2,1,Études techniques,3
+297,30,F,Célibataire,Consulting,Consultant R&D,1,2657,3,3,Études techniques,5
+1239,40,F,Divorcé,Commercial,Responsable commercial,2,6852,10,3,Études techniques,5
+1070,54,F,Marié,Commercial,Responsable commercial,3,10686,2,4,Sciences de la vie,9
+667,27,M,Divorcé,Commercial,Commercial,1,3041,2,1,Marketing,4
+160,33,M,Marié,Commercial,Responsable commercial,2,6146,22,2,Marketing,7
+444,39,M,Marié,Consulting,Responsable d’équipe,5,19272,7,2,Santé,21
+1315,28,F,Marié,Consulting,Consultant,2,6674,1,3,Sciences de la vie,9
+1802,40,F,Marié,Consulting,Consultant,1,3377,2,2,Sciences de la vie,4
+954,40,M,Divorcé,Commercial,Responsable commercial,3,9705,10,4,Marketing,1
+1270,23,M,Marié,Consulting,Consultant R&D,1,1223,1,2,Sciences de la vie,1
+807,40,F,Marié,Consulting,Responsable comptes santé,2,4244,2,2,Santé,8
+1729,30,M,Marié,Consulting,Consultant R&D,1,2862,16,1,Sciences de la vie,10
+1033,37,F,Marié,Consulting,Responsable comptes santé,2,4777,11,2,Santé,1
+1752,29,F,Célibataire,Commercial,Commercial,1,2760,9,3,Marketing,2
+1473,49,M,Marié,Consulting,Responsable comptes santé,2,6651,5,4,Études techniques,3
+1046,32,F,Célibataire,Consulting,Consultant,1,4025,29,4,Santé,8
+1789,46,M,Divorcé,Consulting,Directeur de l’innovation,5,19328,2,4,Santé,2
+1702,23,M,Divorcé,Commercial,Commercial,1,2275,7,3,Sciences de la vie,3
+725,27,F,Marié,Consulting,Directeur des opérations,3,7412,1,2,Sciences de la vie,9
+1604,28,M,Marié,Consulting,Consultant,1,2408,24,3,Santé,1
+1585,36,F,Célibataire,Commercial,Responsable commercial,2,6815,1,4,Sciences de la vie,1
+2010,32,F,Célibataire,Consulting,Consultant,1,2837,29,4,Sciences de la vie,6
+1014,35,F,Divorcé,Consulting,Responsable comptes santé,3,10388,25,4,Santé,16
+1050,53,F,Marié,Commercial,Responsable commercial,3,7525,2,3,Marketing,15
+763,40,F,Célibataire,Consulting,Consultant R&D,1,2342,2,1,Santé,4
+1816,30,F,Célibataire,Consulting,Directeur des opérations,3,9667,10,3,Santé,7
+1633,39,F,Célibataire,Consulting,Directeur des opérations,2,5042,4,3,Santé,9
+799,54,F,Divorcé,Consulting,Directeur des opérations,2,5485,19,4,Santé,5
+729,40,M,Marié,Commercial,Responsable commercial,3,10475,5,4,Sciences de la vie,18
+419,36,F,Marié,Consulting,Consultant,2,5674,24,4,Sciences de la vie,9
+1029,42,M,Marié,Commercial,Responsable d’équipe,5,18303,5,2,Marketing,1
+338,33,F,Marié,Consulting,Consultant R&D,1,2911,5,4,Sciences de la vie,2
+899,35,M,Marié,Consulting,Directeur des opérations,3,10903,25,3,Études techniques,13
+571,30,F,Célibataire,Consulting,Consultant,1,2564,2,3,Santé,11
+586,35,M,Marié,Consulting,Responsable comptes santé,3,7632,16,3,Sciences de la vie,8
+833,30,F,Célibataire,Consulting,Directeur des opérations,2,6877,2,3,Santé,0
+1854,42,M,Marié,Consulting,Consultant R&D,1,2936,10,4,Études techniques,6
+1815,41,F,Divorcé,Commercial,Responsable commercial,3,10447,4,1,Marketing,22
+1395,33,M,Marié,Commercial,Responsable commercial,2,9998,5,1,Sciences de la vie,5
+1971,43,M,Marié,Consulting,Responsable comptes santé,3,7510,11,3,Sciences de la vie,10
+1622,28,F,Divorcé,Consulting,Directeur des opérations,2,4877,27,3,Santé,5
+120,51,M,Célibataire,Commercial,Responsable commercial,2,5441,21,4,Marketing,10
+1166,40,F,Célibataire,Consulting,Directeur de l’innovation,3,13499,9,4,Santé,18
+139,37,M,Divorcé,Consulting,Responsable comptes santé,2,5163,2,2,Sciences de la vie,1
+1127,39,M,Divorcé,Consulting,Responsable comptes santé,4,12169,2,3,Sciences de la vie,18
+1487,29,F,Célibataire,Commercial,Responsable commercial,2,5765,13,3,Études techniques,5
+1871,39,M,Divorcé,Consulting,Consultant R&D,2,3902,19,4,Autre,2
+1701,34,F,Marié,Consulting,Consultant R&D,1,2929,19,3,Sciences de la vie,10
+854,25,M,Célibataire,Consulting,Consultant R&D,1,3424,2,1,Santé,4
+638,49,M,Divorcé,Consulting,Directeur de l’innovation,5,19502,18,4,Sciences de la vie,31
+339,34,M,Marié,Consulting,Directeur des opérations,2,5957,2,4,Sciences de la vie,11
+1979,31,F,Marié,Consulting,Directeur de l’innovation,3,11031,10,3,Santé,11
+1211,30,M,Divorcé,Commercial,Responsable commercial,2,4115,29,4,Sciences de la vie,4
+1364,27,F,Marié,Commercial,Commercial,1,2534,11,3,Santé,1
+1282,51,M,Divorcé,Commercial,Responsable d’équipe,5,19847,9,3,Sciences de la vie,29
+1805,38,M,Divorcé,Ressources humaines,Chargé RH,1,2592,2,3,Ressources humaines,11
+1408,42,F,Marié,Ressources humaines,Responsable d’équipe,4,16799,10,3,Ressources humaines,20
+471,32,F,Marié,Consulting,Consultant,1,2370,2,3,Santé,8
+1662,36,F,Marié,Consulting,Directeur des opérations,2,4374,1,4,Santé,3
+524,31,F,Marié,Consulting,Directeur des opérations,2,4306,7,2,Santé,13
+1949,36,M,Marié,Consulting,Consultant,1,2810,9,4,Sciences de la vie,5
+334,41,M,Divorcé,Consulting,Consultant R&D,2,3072,19,2,Sciences de la vie,1
+388,29,M,Célibataire,Commercial,Responsable commercial,2,4554,2,2,Sciences de la vie,10
+1056,28,M,Marié,Commercial,Commercial,1,1052,10,1,Santé,1
+1402,43,F,Célibataire,Consulting,Consultant R&D,2,4081,6,3,Santé,20
+574,47,F,Divorcé,Consulting,Directeur des opérations,2,5070,2,2,Santé,5
+805,35,F,Marié,Commercial,Commercial,1,2572,8,4,Sciences de la vie,3
+882,32,M,Divorcé,Consulting,Consultant,1,2314,1,3,Sciences de la vie,3
+333,32,M,Marié,Commercial,Responsable commercial,2,4465,26,4,Marketing,3
+1667,35,M,Célibataire,Commercial,Responsable commercial,2,4581,12,4,Autre,11
+327,43,F,Marié,Commercial,Responsable d’équipe,4,16064,16,3,Marketing,17
+710,29,M,Divorcé,Consulting,Consultant R&D,1,2720,1,4,Sciences de la vie,10
+1447,34,F,Marié,Consulting,Consultant,1,3294,1,3,Sciences de la vie,5
+138,34,F,Célibataire,Consulting,Consultant R&D,2,4809,6,4,Autre,16
+1657,20,F,Célibataire,Commercial,Commercial,1,2783,2,3,Santé,2
+1698,33,M,Marié,Consulting,Consultant,1,2028,21,3,Santé,14
+661,43,M,Divorcé,Consulting,Directeur de l’innovation,4,16627,6,4,Autre,1
+2055,50,M,Divorcé,Commercial,Responsable commercial,3,10854,28,3,Marketing,3
+361,38,M,Marié,Commercial,Responsable commercial,2,5249,2,2,Sciences de la vie,8
+861,30,M,Divorcé,Consulting,Consultant R&D,1,3761,5,4,Sciences de la vie,5
+1597,34,M,Marié,Consulting,Responsable comptes santé,2,5063,10,4,Études techniques,8
+879,25,M,Marié,Commercial,Responsable commercial,2,4194,3,1,Autre,5
+1507,28,M,Célibataire,Commercial,Responsable commercial,2,4898,7,3,Sciences de la vie,4
+380,37,F,Divorcé,Consulting,Directeur de l’innovation,3,13603,1,4,Santé,5
+274,27,M,Marié,Consulting,Directeur des opérations,2,4298,1,1,Études techniques,2
+1003,47,F,Célibataire,Commercial,Responsable commercial,2,4163,4,2,Sciences de la vie,9
+1865,29,M,Marié,Ressources humaines,Chargé RH,1,2804,6,1,Santé,1
+1201,53,F,Divorcé,Consulting,Responsable d’équipe,5,18606,7,2,Santé,7
+1409,52,F,Marié,Consulting,Consultant,1,2950,8,4,Autre,5
+1477,33,M,Marié,Commercial,Responsable commercial,2,4373,7,3,Santé,4
+1960,28,M,Divorcé,Consulting,Consultant,1,2367,17,3,Études techniques,4
+1396,32,M,Marié,Commercial,Responsable commercial,2,4078,2,1,Marketing,3
+632,24,M,Marié,Commercial,Commercial,1,2400,24,3,Santé,2
+997,50,M,Divorcé,Consulting,Directeur de l’innovation,4,17399,1,2,Santé,5
+1912,31,F,Divorcé,Commercial,Responsable commercial,2,6583,10,2,Santé,5
+1668,38,M,Marié,Consulting,Consultant R&D,2,4735,1,3,Sciences de la vie,13
+804,34,F,Célibataire,Consulting,Consultant R&D,1,4381,2,4,Santé,6
+1009,24,F,Divorcé,Consulting,Directeur des opérations,2,4377,17,1,Santé,4
+207,32,F,Célibataire,Commercial,Responsable commercial,3,8998,8,3,Marketing,9
+152,37,M,Célibataire,Commercial,Responsable commercial,3,7428,3,3,Sciences de la vie,5
+520,43,M,Divorcé,Consulting,Directeur de l’innovation,4,14336,12,3,Sciences de la vie,25
+1909,41,F,Marié,Commercial,Responsable commercial,2,4393,8,3,Marketing,5
+964,40,M,Divorcé,Consulting,Consultant R&D,1,3617,9,4,Santé,1
+395,28,F,Célibataire,Consulting,Consultant R&D,1,3310,8,2,Sciences de la vie,5
+126,54,F,Marié,Consulting,Directeur de l’innovation,3,13549,2,4,Études techniques,4
+1258,48,M,Célibataire,Consulting,Consultant,1,2559,2,2,Études techniques,1
+1367,51,F,Célibataire,Consulting,Directeur des opérations,4,13142,11,2,Études techniques,5
+1026,39,F,Marié,Consulting,Directeur des opérations,4,12742,1,1,Sciences de la vie,21
+309,59,M,Marié,Consulting,Consultant R&D,1,2177,3,3,Sciences de la vie,1
+1790,36,M,Marié,Consulting,Responsable comptes santé,3,8321,10,3,Sciences de la vie,12
+1216,28,M,Marié,Consulting,Consultant,1,3196,19,4,Santé,6
+1105,37,F,Divorcé,Commercial,Responsable commercial,2,6694,10,4,Sciences de la vie,1
+424,31,M,Marié,Ressources humaines,Chargé RH,2,6410,2,3,Ressources humaines,2
+1882,34,M,Marié,Commercial,Responsable commercial,3,9713,4,3,Sciences de la vie,5
+1842,31,M,Marié,Ressources humaines,Chargé RH,1,2956,18,5,Ressources humaines,1
+1502,33,F,Marié,Consulting,Consultant,1,3838,4,4,Santé,5
+401,26,M,Célibataire,Commercial,Responsable commercial,2,5828,4,4,Marketing,8
+970,37,M,Marié,Commercial,Responsable commercial,3,10609,1,4,Sciences de la vie,14
+605,42,M,Marié,Consulting,Directeur des opérations,3,7406,24,3,Santé,10
+83,36,F,Divorcé,Consulting,Responsable comptes santé,3,10096,8,3,Études techniques,17
+2,49,M,Marié,Consulting,Consultant R&D,2,5130,8,1,Sciences de la vie,10
+1255,43,M,Marié,Consulting,Directeur de l’innovation,5,19740,3,3,Sciences de la vie,8
+2016,32,F,Marié,Commercial,Responsable commercial,3,10422,1,4,Marketing,14
+40,44,M,Marié,Consulting,Responsable comptes santé,2,6465,10,4,Autre,4
+1016,20,F,Célibataire,Consulting,Consultant R&D,1,2600,11,3,Santé,1
+162,51,M,Célibataire,Consulting,Directeur de l’innovation,5,19537,6,3,Sciences de la vie,20
+1694,55,M,Divorcé,Consulting,Consultant R&D,1,3537,22,3,Études techniques,4
+1137,35,M,Divorcé,Commercial,Responsable commercial,2,4968,11,2,Marketing,5
+2044,50,M,Divorcé,Commercial,Responsable commercial,2,6728,1,4,Sciences de la vie,6
+969,33,F,Célibataire,Consulting,Responsable comptes santé,2,6949,1,3,Sciences de la vie,5
+1515,33,M,Célibataire,Consulting,Responsable comptes santé,2,6388,8,5,Sciences de la vie,0
+1684,23,M,Célibataire,Consulting,Consultant,1,3989,8,1,Santé,5
+1474,40,M,Divorcé,Consulting,Consultant R&D,1,2345,2,3,Santé,3
+1481,44,F,Marié,Commercial,Responsable commercial,2,4768,1,5,Marketing,1
+254,55,M,Célibataire,Consulting,Directeur de l’innovation,5,18722,14,4,Santé,24
+634,38,F,Marié,Consulting,Responsable comptes santé,2,9824,10,3,Santé,1
+1329,41,M,Célibataire,Commercial,Responsable commercial,2,6151,10,2,Santé,19
+1746,24,M,Marié,Ressources humaines,Chargé RH,1,2145,10,3,Santé,2
+1569,35,F,Divorcé,Consulting,Consultant,1,2074,2,3,Sciences de la vie,1
+593,22,M,Célibataire,Consulting,Consultant,1,3894,4,1,Études techniques,2
+1552,40,M,Divorcé,Consulting,Responsable comptes santé,2,4069,8,2,Sciences de la vie,2
+323,50,F,Divorcé,Commercial,Responsable d’équipe,5,19517,1,4,Santé,7
+446,33,M,Célibataire,Commercial,Responsable commercial,2,4682,10,3,Marketing,7
+1071,56,F,Marié,Consulting,Consultant R&D,1,2942,9,3,Santé,5
+341,45,M,Marié,Consulting,Directeur des opérations,2,6434,7,4,Sciences de la vie,3
+55,26,M,Célibataire,Consulting,Consultant,1,2293,25,3,Sciences de la vie,1
+1268,33,M,Divorcé,Commercial,Responsable commercial,3,8380,10,5,Marketing,9
+523,34,F,Marié,Commercial,Responsable commercial,2,6538,4,4,Marketing,3
+538,25,M,Marié,Consulting,Consultant,1,4031,3,3,Santé,2
+1627,39,M,Divorcé,Consulting,Consultant,2,3069,3,2,Santé,10
+1076,43,M,Divorcé,Commercial,Responsable commercial,3,10798,25,3,Santé,1
+353,51,M,Marié,Consulting,Consultant R&D,1,2723,1,3,Sciences de la vie,1
+1417,26,M,Célibataire,Consulting,Consultant,1,3578,7,3,Autre,7
+960,20,M,Célibataire,Consulting,Consultant,1,2973,4,3,Études techniques,1
+769,53,M,Célibataire,Consulting,Consultant,2,2450,6,3,Sciences de la vie,2
+1683,44,F,Divorcé,Ressources humaines,Chargé RH,1,3195,1,3,Sciences de la vie,2
+936,42,F,Célibataire,Commercial,Responsable commercial,2,6244,14,2,Santé,5
+238,36,M,Célibataire,Consulting,Consultant,1,2088,3,2,Santé,8
+448,43,F,Divorcé,Consulting,Consultant,2,5257,10,4,Sciences de la vie,9
+174,50,F,Célibataire,Commercial,Responsable commercial,3,9208,12,3,Marketing,2
+952,25,M,Marié,Commercial,Commercial,1,2413,19,2,Marketing,1
+967,36,M,Marié,Commercial,Responsable commercial,3,10325,3,1,Sciences de la vie,16
+1438,47,M,Marié,Consulting,Consultant R&D,1,3420,1,3,Études techniques,6
+1892,40,M,Divorcé,Consulting,Responsable d’équipe,4,16823,1,4,Sciences de la vie,19
+1467,34,F,Marié,Ressources humaines,Chargé RH,1,2742,9,4,Études techniques,2
+1433,31,F,Célibataire,Consulting,Consultant R&D,1,1261,8,3,Sciences de la vie,1
+1852,29,M,Marié,Consulting,Consultant,1,3812,20,1,Santé,11
+302,45,F,Célibataire,Commercial,Responsable commercial,3,8865,6,3,Santé,19
+1114,33,F,Marié,Commercial,Responsable commercial,2,4302,7,3,Sciences de la vie,3
+1235,32,F,Célibataire,Consulting,Consultant R&D,2,4998,2,2,Sciences de la vie,8
+57,30,F,Célibataire,Consulting,Consultant,2,4011,1,2,Santé,12
+1934,47,M,Marié,Consulting,Consultant R&D,2,5467,14,4,Études techniques,8
+1277,45,F,Célibataire,Commercial,Responsable d’équipe,5,18824,2,3,Marketing,24
+1465,45,M,Marié,Consulting,Directeur des opérations,3,9380,29,3,Études techniques,3
+809,42,M,Divorcé,Consulting,Responsable d’équipe,5,18430,8,3,Sciences de la vie,24
+124,46,M,Marié,Consulting,Responsable comptes santé,3,10673,1,3,Santé,10
+1546,45,M,Marié,Consulting,Consultant R&D,1,2132,28,3,Études techniques,5
+288,46,M,Divorcé,Consulting,Responsable comptes santé,3,9396,1,4,Santé,4
+1655,49,F,Marié,Consulting,Directeur de l’innovation,4,16413,22,4,Autre,4
+1083,26,M,Marié,Consulting,Consultant,1,3955,1,2,Santé,5
+743,38,F,Célibataire,Consulting,Directeur des opérations,3,7861,1,3,Sciences de la vie,1
+1509,49,F,Marié,Consulting,Consultant,2,4789,3,2,Santé,3
+808,34,F,Marié,Commercial,Responsable commercial,2,6500,8,2,Sciences de la vie,3
+1550,40,M,Célibataire,Ressources humaines,Responsable d’équipe,4,16437,6,2,Santé,21
+437,27,M,Célibataire,Commercial,Responsable commercial,2,4478,2,3,Sciences de la vie,5
+639,24,M,Marié,Consulting,Consultant R&D,1,2725,23,3,Santé,6
+1154,28,M,Divorcé,Consulting,Consultant R&D,1,2703,6,3,Sciences de la vie,3
+562,30,M,Marié,Consulting,Consultant,1,2097,3,3,Sciences de la vie,5
+1951,34,M,Divorcé,Commercial,Responsable commercial,3,8628,13,4,Santé,8
+1595,42,M,Célibataire,Consulting,Responsable d’équipe,5,19613,9,2,Autre,1
+1822,40,F,Divorcé,Consulting,Responsable comptes santé,2,6513,1,3,Sciences de la vie,5
+1893,26,F,Marié,Consulting,Consultant R&D,1,2933,1,2,Sciences de la vie,1
+786,34,M,Célibataire,Commercial,Responsable commercial,2,6274,2,3,Autre,6
+532,56,F,Marié,Commercial,Responsable commercial,4,13212,6,3,Sciences de la vie,7
+1152,38,M,Marié,Ressources humaines,Chargé RH,1,2844,1,3,Ressources humaines,7
+407,36,M,Marié,Consulting,Consultant,1,3688,18,4,Sciences de la vie,1
+613,31,M,Divorcé,Commercial,Responsable d’équipe,3,11557,7,3,Sciences de la vie,5
+1190,32,F,Divorcé,Commercial,Commercial,1,2827,2,1,Sciences de la vie,1
+715,37,M,Célibataire,Consulting,Consultant R&D,1,4680,10,2,Sciences de la vie,1
+246,31,F,Marié,Consulting,Consultant R&D,1,3929,12,1,Santé,4
+829,36,M,Marié,Ressources humaines,Chargé RH,1,2143,13,3,Ressources humaines,5
+1196,37,F,Marié,Consulting,Directeur des opérations,2,6474,1,3,Sciences de la vie,14
+1495,24,F,Marié,Commercial,Commercial,1,2033,13,2,Sciences de la vie,1
+837,38,M,Divorcé,Consulting,Responsable comptes santé,2,6288,12,3,Sciences de la vie,4
+942,35,F,Marié,Consulting,Responsable comptes santé,2,4014,21,1,Sciences de la vie,10
+1457,46,M,Divorcé,Commercial,Responsable commercial,3,10096,9,3,Marketing,7
+1594,36,M,Marié,Consulting,Consultant,2,5562,6,4,Sciences de la vie,3
+1018,26,M,Marié,Consulting,Directeur des opérations,2,5472,2,2,Santé,8
+1764,32,M,Célibataire,Consulting,Consultant R&D,1,2718,5,4,Études techniques,7
+7,27,M,Marié,Consulting,Consultant,1,3468,2,1,Santé,2
+190,32,F,Célibataire,Consulting,Consultant,1,4200,9,3,Santé,5
+1069,46,M,Divorcé,Consulting,Directeur de l’innovation,5,19627,1,4,Santé,2
+525,43,M,Marié,Consulting,Consultant,1,2258,21,3,Santé,3
+727,32,F,Célibataire,Consulting,Directeur de l’innovation,3,11159,3,2,Sciences de la vie,7
+175,31,F,Marié,Commercial,Responsable commercial,2,4559,20,3,Sciences de la vie,2
+411,18,F,Célibataire,Commercial,Commercial,1,1200,10,3,Santé,0
+1564,35,M,Célibataire,Consulting,Consultant,1,2450,1,3,Santé,3
+1312,36,F,Marié,Consulting,Responsable comptes santé,3,7094,10,4,Études techniques,7
+2023,23,M,Marié,Commercial,Commercial,1,1790,9,3,Marketing,1
+1712,45,M,Marié,Consulting,Responsable comptes santé,3,10748,1,1,Sciences de la vie,23
+1407,26,M,Célibataire,Consulting,Consultant R&D,1,3904,2,1,Santé,4
+1244,27,M,Marié,Consulting,Consultant R&D,1,2235,14,3,Sciences de la vie,9
+897,53,M,Marié,Commercial,Responsable commercial,4,11836,8,3,Marketing,2
+1619,27,M,Divorcé,Consulting,Consultant,1,4066,19,3,Autre,7
+1363,48,M,Célibataire,Consulting,Directeur des opérations,3,7898,4,3,Sciences de la vie,10
+31,34,M,Célibataire,Consulting,Consultant R&D,1,2960,6,1,Santé,4
+163,31,M,Marié,Commercial,Responsable commercial,2,6172,6,4,Sciences de la vie,7
+1940,38,M,Divorcé,Consulting,Consultant R&D,1,4771,9,2,Sciences de la vie,5
+299,30,F,Célibataire,Commercial,Responsable commercial,2,6696,26,4,Marketing,6
+1801,46,M,Célibataire,Commercial,Responsable commercial,2,7991,26,2,Sciences de la vie,2
+385,50,M,Divorcé,Consulting,Directeur de l’innovation,5,19144,4,1,Sciences de la vie,10
+819,33,F,Célibataire,Commercial,Responsable commercial,2,5324,16,3,Marketing,3
+2046,45,F,Célibataire,Commercial,Responsable commercial,2,4850,20,3,Sciences de la vie,5
+1993,47,M,Célibataire,Consulting,Responsable comptes santé,3,8633,25,3,Santé,17
+235,19,F,Célibataire,Commercial,Commercial,1,2325,1,1,Études techniques,0
+1503,47,F,Marié,Commercial,Responsable commercial,2,4591,14,3,Santé,5
+796,26,M,Célibataire,Commercial,Responsable commercial,2,5326,8,3,Études techniques,4
+453,40,M,Marié,Commercial,Responsable commercial,2,7457,1,2,Santé,4
+930,28,F,Divorcé,Consulting,Consultant R&D,1,2377,9,3,Santé,2
+343,39,F,Célibataire,Consulting,Responsable comptes santé,3,10938,2,4,Études techniques,19
+1157,33,F,Célibataire,Commercial,Responsable commercial,2,8224,9,4,Marketing,5
+1731,47,M,Marié,Commercial,Responsable commercial,2,4978,2,4,Marketing,1
+974,29,F,Marié,Commercial,Commercial,1,2157,20,3,Études techniques,3
+1200,44,M,Célibataire,Consulting,Consultant R&D,1,2936,10,4,Sciences de la vie,6
+1770,55,M,Marié,Consulting,Directeur de l’innovation,5,19038,2,3,Santé,1
+1218,35,M,Marié,Commercial,Responsable commercial,2,8966,17,4,Sciences de la vie,7
+1115,34,M,Marié,Consulting,Consultant R&D,1,2979,3,4,Sciences de la vie,0
+1574,32,M,Marié,Consulting,Consultant R&D,2,4087,1,4,Études techniques,6
+1665,54,F,Marié,Consulting,Responsable d’équipe,4,17426,22,5,Santé,10
+1640,37,F,Marié,Consulting,Consultant R&D,1,3936,10,3,Santé,8
+1132,39,M,Célibataire,Consulting,Consultant,2,6782,9,3,Sciences de la vie,5
+392,44,M,Divorcé,Consulting,Consultant,1,3161,24,3,Sciences de la vie,1
+1933,28,F,Célibataire,Commercial,Responsable commercial,2,9854,13,2,Marketing,2
+1972,38,M,Marié,Ressources humaines,Chargé RH,1,2991,1,4,Autre,6
+1814,41,M,Célibataire,Consulting,Responsable comptes santé,2,6870,5,3,Sciences de la vie,3
+485,33,F,Célibataire,Commercial,Commercial,1,2851,5,3,Marketing,1
+1706,43,M,Marié,Commercial,Responsable commercial,2,7847,2,3,Santé,10
+1547,42,M,Marié,Consulting,Responsable comptes santé,3,10124,2,3,Sciences de la vie,20
+328,33,F,Marié,Consulting,Consultant,1,2707,2,2,Sciences de la vie,9
+1079,21,F,Célibataire,Consulting,Consultant,1,1416,10,3,Sciences de la vie,1
+1294,36,F,Célibataire,Consulting,Directeur des opérations,2,5410,2,4,Sciences de la vie,16
+1080,46,F,Divorcé,Consulting,Consultant R&D,2,4615,8,4,Sciences de la vie,16
+303,54,F,Marié,Commercial,Responsable commercial,2,5940,3,3,Marketing,6
+306,37,M,Divorcé,Consulting,Directeur de l’innovation,3,12185,11,3,Autre,10
+1171,42,M,Célibataire,Commercial,Responsable commercial,2,5155,4,4,Marketing,6
+227,41,M,Divorcé,Consulting,Consultant R&D,1,2451,14,3,Sciences de la vie,9
+283,29,F,Marié,Commercial,Responsable commercial,3,7639,27,3,Marketing,10
+702,33,M,Célibataire,Consulting,Consultant R&D,1,3348,3,3,Sciences de la vie,10
+1273,25,M,Célibataire,Commercial,Commercial,1,1118,24,1,Sciences de la vie,1
+24,38,M,Célibataire,Consulting,Consultant R&D,1,3944,2,3,Sciences de la vie,3
+1630,35,F,Marié,Consulting,Responsable comptes santé,2,4148,8,4,Sciences de la vie,14
+1941,49,M,Marié,Consulting,Directeur de l’innovation,5,19161,2,1,Sciences de la vie,5
+456,30,F,Divorcé,Commercial,Responsable commercial,2,6118,5,3,Marketing,10
+1782,38,F,Marié,Consulting,Consultant,1,3702,6,2,Autre,5
+1539,50,M,Célibataire,Consulting,Directeur de l’innovation,4,14411,22,5,Santé,32
+889,32,M,Marié,Commercial,Responsable commercial,2,6524,5,2,Sciences de la vie,10
+1358,25,M,Marié,Consulting,Consultant,1,3669,19,1,Santé,3
+1578,55,M,Marié,Commercial,Responsable d’équipe,5,19586,26,5,Marketing,36
+1212,40,M,Marié,Commercial,Responsable commercial,2,4327,2,4,Santé,0
+496,35,M,Célibataire,Consulting,Responsable comptes santé,2,6540,9,4,Sciences de la vie,1
+789,36,M,Célibataire,Commercial,Responsable commercial,3,7587,8,4,Sciences de la vie,10
+1172,35,M,Marié,Consulting,Consultant,1,2258,1,4,Santé,8
+1674,49,F,Divorcé,Consulting,Consultant,1,2587,16,3,Santé,2
+1747,30,F,Divorcé,Ressources humaines,Chargé RH,1,2180,8,3,Ressources humaines,4
+143,25,M,Marié,Consulting,Consultant R&D,1,2889,7,1,Santé,2
+717,34,F,Célibataire,Consulting,Responsable comptes santé,3,8621,9,3,Santé,8
+582,33,M,Marié,Consulting,Responsable d’équipe,3,13610,15,1,Santé,7
+1676,47,F,Divorcé,Commercial,Responsable d’équipe,4,15972,2,4,Sciences de la vie,3
+64,48,M,Célibataire,Consulting,Consultant,3,5381,1,2,Sciences de la vie,1
+2020,44,M,Célibataire,Consulting,Consultant R&D,1,2436,1,3,Santé,4
+608,26,F,Divorcé,Ressources humaines,Chargé RH,1,2741,17,4,Sciences de la vie,7
+944,49,F,Marié,Consulting,Consultant,3,7403,8,2,Autre,26
+1556,36,M,Célibataire,Commercial,Commercial,1,2644,2,4,Sciences de la vie,3
+1362,36,F,Marié,Commercial,Responsable commercial,2,4639,7,3,Marketing,15
+530,31,M,Marié,Consulting,Consultant,1,2218,1,2,Sciences de la vie,4
+1204,46,F,Marié,Commercial,Responsable d’équipe,4,17048,2,3,Marketing,26
+1740,40,M,Célibataire,Commercial,Responsable d’équipe,5,19833,7,4,Santé,21
+1994,33,M,Divorcé,Consulting,Consultant,1,2008,1,2,Santé,1
+1878,22,M,Célibataire,Consulting,Consultant R&D,1,2472,7,1,Sciences de la vie,1
+1881,31,M,Divorcé,Consulting,Consultant,2,4197,20,3,Sciences de la vie,10
+675,22,M,Marié,Consulting,Consultant R&D,1,2773,6,1,Santé,2
+121,30,F,Divorcé,Commercial,Responsable commercial,2,5209,4,2,Santé,11
+828,28,M,Célibataire,Consulting,Consultant R&D,1,4382,2,4,Santé,2
+403,37,M,Marié,Consulting,Consultant R&D,1,2326,9,3,Santé,4
+1837,58,M,Marié,Consulting,Directeur de l’innovation,4,15787,15,4,Sciences de la vie,2
+1956,31,M,Marié,Consulting,Consultant R&D,2,5003,1,3,Sciences de la vie,10
+410,41,M,Célibataire,Commercial,Responsable d’équipe,4,16015,2,4,Sciences de la vie,22
+1555,32,F,Marié,Consulting,Consultant R&D,2,5878,5,2,Sciences de la vie,7
+374,55,M,Célibataire,Consulting,Responsable d’équipe,5,19045,1,3,Santé,36
+1221,36,M,Divorcé,Consulting,Consultant,1,2741,6,4,Sciences de la vie,7
+1656,50,F,Divorcé,Consulting,Directeur de l’innovation,3,13269,17,5,Sciences de la vie,14
+1017,30,F,Célibataire,Consulting,Consultant,1,2422,5,3,Santé,3
+1542,42,M,Marié,Consulting,Consultant,1,4841,2,3,Santé,1
+1863,46,F,Divorcé,Commercial,Responsable commercial,4,13225,3,3,Études techniques,19
+2038,32,M,Célibataire,Consulting,Consultant R&D,1,2439,2,3,Études techniques,4
+1981,24,M,Célibataire,Consulting,Responsable comptes santé,2,4617,1,2,Sciences de la vie,4
+744,44,M,Célibataire,Consulting,Consultant,1,3708,24,3,Santé,5
+1677,49,M,Célibataire,Consulting,Responsable d’équipe,4,15379,1,3,Sciences de la vie,8
+2049,35,M,Marié,Consulting,Responsable comptes santé,2,5689,18,4,Sciences de la vie,10
+363,46,F,Marié,Commercial,Responsable d’équipe,4,16872,2,3,Études techniques,7
+105,35,M,Célibataire,Consulting,Consultant R&D,1,2859,1,3,Santé,6
+910,33,M,Divorcé,Ressources humaines,Chargé RH,1,2277,3,2,Ressources humaines,4
+1762,29,F,Divorcé,Consulting,Consultant R&D,1,2109,4,3,Études techniques,1
+1424,55,M,Divorcé,Consulting,Directeur de l’innovation,4,14732,1,4,Santé,7
+665,44,F,Célibataire,Ressources humaines,Chargé RH,2,5985,1,4,Sciences de la vie,2
+1867,48,M,Marié,Consulting,Directeur de l’innovation,5,19665,10,3,Sciences de la vie,22
+1645,35,M,Divorcé,Commercial,Responsable commercial,2,5440,15,2,Santé,2
+2017,37,F,Marié,Consulting,Directeur de l’innovation,3,13744,10,3,Sciences de la vie,16
+698,54,M,Marié,Ressources humaines,Chargé RH,3,10725,19,4,Santé,9
+1234,32,F,Marié,Consulting,Consultant,1,2743,13,3,Autre,2
+46,43,F,Divorcé,Consulting,Consultant R&D,1,2645,2,2,Santé,5
+1992,25,M,Divorcé,Consulting,Consultant,1,3977,2,1,Autre,2
+488,41,M,Célibataire,Commercial,Responsable commercial,2,9355,4,3,Marketing,8
+983,38,F,Célibataire,Commercial,Responsable commercial,2,5666,10,3,Études techniques,5
+1954,29,M,Marié,Consulting,Responsable comptes santé,2,5373,1,3,Sciences de la vie,5
+1289,34,M,Marié,Ressources humaines,Chargé RH,2,4490,11,3,Sciences de la vie,10
+1608,44,F,Divorcé,Consulting,Directeur de l’innovation,5,19049,7,3,Santé,22
+1900,48,F,Divorcé,Consulting,Responsable d’équipe,4,17174,22,3,Santé,22
+947,31,F,Marié,Commercial,Responsable commercial,2,6932,20,2,Marketing,9
+998,33,F,Marié,Consulting,Responsable comptes santé,2,5488,1,4,Autre,6
+728,47,M,Célibataire,Commercial,Responsable commercial,2,4960,14,4,Marketing,7
+1267,44,M,Marié,Commercial,Responsable d’équipe,5,18213,5,3,Marketing,22
+1296,28,M,Marié,Consulting,Consultant,1,3867,2,3,Sciences de la vie,2
+1039,44,F,Marié,Commercial,Responsable commercial,4,13320,28,3,Santé,12
+1982,23,M,Célibataire,Consulting,Consultant,1,2647,12,2,Autre,5
+131,58,M,Célibataire,Commercial,Responsable commercial,4,13872,10,4,Santé,37
+806,30,M,Marié,Consulting,Consultant,1,3833,1,3,Sciences de la vie,2
+1391,51,M,Marié,Commercial,Responsable commercial,3,10596,2,3,Marketing,4
+1283,59,M,Célibataire,Consulting,Directeur des opérations,3,10512,18,4,Santé,9
+340,37,F,Marié,Consulting,Consultant R&D,1,3920,1,2,Santé,3
+116,51,M,Marié,Consulting,Consultant,1,2075,9,4,Sciences de la vie,4
+1649,40,M,Célibataire,Consulting,Consultant,1,2166,7,3,Sciences de la vie,4
+760,39,F,Marié,Ressources humaines,Chargé RH,2,6389,3,3,Ressources humaines,8
+1485,34,M,Divorcé,Consulting,Directeur de l’innovation,4,17007,15,3,Santé,14
+999,41,M,Divorcé,Consulting,Directeur de l’innovation,5,19419,9,3,Santé,18
+1001,27,F,Marié,Consulting,Consultant,1,2811,16,4,Études techniques,2
+287,40,M,Marié,Consulting,Responsable comptes santé,2,4876,9,5,Sciences de la vie,3
+1148,42,M,Célibataire,Consulting,Consultant,2,4272,29,3,Santé,1
+1344,34,M,Divorcé,Consulting,Responsable comptes santé,3,8500,9,3,Sciences de la vie,9
+554,24,F,Célibataire,Commercial,Commercial,1,3202,1,1,Études techniques,5
+1238,33,M,Marié,Consulting,Consultant R&D,1,2781,9,3,Santé,14
+155,36,F,Divorcé,Consulting,Consultant,1,2835,3,2,Sciences de la vie,1
+1097,28,F,Célibataire,Consulting,Consultant R&D,2,3660,10,3,Autre,8
+752,42,M,Divorcé,Consulting,Consultant R&D,1,2759,19,3,Santé,2
+233,27,M,Marié,Consulting,Consultant R&D,1,3058,17,3,Études techniques,5
+151,34,F,Divorcé,Consulting,Consultant R&D,2,4505,6,4,Sciences de la vie,1
+1807,34,M,Marié,Consulting,Consultant,2,5346,9,4,Sciences de la vie,7
+1094,27,M,Marié,Consulting,Consultant,1,4621,8,5,Sciences de la vie,3
+211,51,M,Marié,Consulting,Directeur des opérations,2,6132,7,4,Santé,1
+218,27,M,Divorcé,Consulting,Consultant R&D,1,2024,9,3,Santé,2
+887,49,F,Marié,Consulting,Consultant R&D,1,3580,1,3,Études techniques,4
+14,35,M,Marié,Consulting,Consultant,1,2426,16,3,Santé,5
+1703,44,F,Marié,Consulting,Responsable comptes santé,3,7879,2,3,Sciences de la vie,8
+284,22,M,Divorcé,Consulting,Consultant R&D,1,2328,5,3,Sciences de la vie,4
+1955,32,F,Divorcé,Consulting,Responsable comptes santé,2,6667,15,4,Santé,5
+1275,26,M,Célibataire,Consulting,Consultant R&D,1,2875,4,2,Sciences de la vie,8
+63,35,M,Marié,Consulting,Consultant,1,2269,8,1,Sciences de la vie,1
+1813,43,M,Célibataire,Consulting,Consultant R&D,1,2438,9,3,Sciences de la vie,3
+420,32,M,Marié,Commercial,Responsable commercial,2,5484,7,3,Sciences de la vie,13
+454,29,M,Marié,Consulting,Consultant,1,2119,8,4,Autre,7
+990,36,M,Divorcé,Commercial,Responsable commercial,2,5079,8,4,Études techniques,7
+1898,27,F,Célibataire,Commercial,Responsable commercial,2,6500,2,2,Santé,8
+382,38,F,Divorcé,Commercial,Responsable commercial,2,5605,7,2,Santé,8
+1943,42,M,Divorcé,Commercial,Responsable commercial,2,5087,12,4,Marketing,0
+231,32,M,Célibataire,Consulting,Consultant R&D,1,3038,6,5,Sciences de la vie,5
+215,40,M,Marié,Commercial,Responsable commercial,3,10855,4,4,Marketing,12
+1308,58,M,Divorcé,Consulting,Consultant R&D,1,2372,23,4,Sciences de la vie,2
+1664,36,M,Divorcé,Consulting,Responsable comptes santé,2,6842,3,2,Sciences de la vie,5
+117,30,M,Marié,Consulting,Responsable comptes santé,2,4152,2,3,Sciences de la vie,11
+1911,42,M,Marié,Consulting,Directeur de l’innovation,3,13348,6,3,Santé,13
+1720,32,M,Marié,Consulting,Consultant R&D,1,3433,10,3,Sciences de la vie,5
+1758,33,F,Célibataire,Commercial,Responsable commercial,3,8564,16,3,Sciences de la vie,0
+311,37,M,Divorcé,Commercial,Commercial,1,2793,4,4,Marketing,9
+624,46,F,Marié,Consulting,Responsable comptes santé,3,10527,18,1,Santé,2
+913,44,M,Marié,Consulting,Consultant R&D,1,2559,9,2,Sciences de la vie,8
+1821,46,F,Marié,Consulting,Responsable comptes santé,2,8926,21,2,Santé,9
+1673,31,F,Marié,Commercial,Responsable commercial,2,5476,5,4,Sciences de la vie,10
+1774,34,M,Divorcé,Commercial,Responsable commercial,2,4001,10,3,Sciences de la vie,15
+1472,53,M,Célibataire,Consulting,Directeur de l’innovation,4,16598,2,3,Santé,9
+1293,43,F,Célibataire,Commercial,Responsable commercial,3,10231,4,4,Marketing,21
+1184,34,M,Célibataire,Consulting,Responsable comptes santé,2,5343,1,3,Santé,13
+1024,48,M,Célibataire,Consulting,Responsable comptes santé,3,10999,4,4,Sciences de la vie,15
+626,37,M,Divorcé,Commercial,Responsable commercial,3,8834,9,4,Santé,9
+1724,40,F,Marié,Consulting,Directeur des opérations,2,6516,8,2,Sciences de la vie,1
+1862,32,M,Célibataire,Commercial,Responsable commercial,2,9907,2,4,Marketing,2
+1755,34,M,Marié,Consulting,Consultant R&D,1,2932,2,4,Santé,5
+1369,35,F,Marié,Consulting,Consultant,2,5363,1,3,Santé,9
+1975,39,M,Célibataire,Commercial,Responsable commercial,4,13341,15,4,Marketing,20
+475,30,F,Marié,Commercial,Responsable commercial,2,4736,25,2,Études techniques,2
+198,30,M,Célibataire,Consulting,Consultant,1,2720,2,1,Santé,5
+498,28,M,Célibataire,Commercial,Responsable commercial,2,5253,9,4,Sciences de la vie,7
+902,43,F,Marié,Consulting,Responsable comptes santé,2,5562,1,3,Sciences de la vie,5
+1136,28,M,Marié,Consulting,Consultant R&D,1,3201,2,1,Sciences de la vie,5
+1707,24,M,Marié,Consulting,Consultant R&D,1,4401,9,3,Santé,5
+1659,36,M,Célibataire,Consulting,Consultant,1,2013,7,3,Sciences de la vie,4
+1794,37,M,Divorcé,Ressources humaines,Chargé RH,2,4071,8,2,Autre,10
+776,52,M,Marié,Commercial,Responsable d’équipe,4,16856,3,4,Marketing,34
+1303,25,F,Célibataire,Consulting,Consultant R&D,1,2096,1,3,Santé,2
+1533,23,M,Célibataire,Consulting,Consultant,2,2272,20,1,Sciences de la vie,4
+677,33,M,Divorcé,Commercial,Responsable commercial,2,7104,8,4,Marketing,5
+2064,27,M,Marié,Consulting,Directeur des opérations,2,6142,4,3,Sciences de la vie,6
+1469,28,M,Célibataire,Commercial,Responsable commercial,2,8463,5,3,Santé,5
+842,55,M,Célibataire,Commercial,Responsable commercial,2,5160,2,1,Santé,9
+330,32,F,Marié,Commercial,Commercial,1,3931,4,2,Sciences de la vie,4
+1030,50,M,Marié,Consulting,Consultant,1,2380,9,3,Sciences de la vie,1
+27,36,M,Célibataire,Commercial,Commercial,1,3407,9,4,Sciences de la vie,5
+716,50,M,Marié,Consulting,Consultant,1,3221,28,1,Santé,20
+1986,40,F,Marié,Commercial,Responsable commercial,2,5677,2,2,Marketing,11
+851,51,F,Marié,Commercial,Responsable d’équipe,4,16307,26,4,Marketing,20
+1074,55,M,Célibataire,Consulting,Responsable d’équipe,4,16756,2,1,Santé,9
+165,58,F,Marié,Consulting,Responsable comptes santé,3,10312,23,4,Santé,40
+79,38,F,Célibataire,Consulting,Consultant,2,2406,29,5,Sciences de la vie,10
+567,30,F,Marié,Commercial,Responsable commercial,3,8412,22,4,Autre,9
+1932,34,M,Marié,Consulting,Consultant R&D,2,5747,22,4,Autre,15
+372,45,M,Marié,Consulting,Responsable comptes santé,4,13496,20,2,Santé,20
+77,37,M,Divorcé,Consulting,Directeur des opérations,2,5993,1,4,Sciences de la vie,7
+1800,39,M,Célibataire,Consulting,Directeur de l’innovation,3,13464,10,1,Santé,4
+1689,53,M,Marié,Consulting,Responsable comptes santé,3,7005,24,4,Santé,4
+270,42,F,Divorcé,Consulting,Directeur des opérations,2,5265,21,2,Santé,5
+13,36,M,Marié,Consulting,Responsable comptes santé,2,5237,27,3,Santé,7
+501,36,F,Marié,Consulting,Consultant R&D,1,2543,2,3,Sciences de la vie,2
+1355,38,F,Divorcé,Commercial,Responsable commercial,2,6893,2,2,Sciences de la vie,7
+1475,44,M,Célibataire,Consulting,Consultant R&D,1,3420,20,3,Sciences de la vie,5
+463,29,F,Divorcé,Commercial,Responsable commercial,2,8268,10,1,Marketing,7
+2008,35,M,Célibataire,Consulting,Consultant R&D,2,5098,9,4,Santé,10
+41,30,M,Célibataire,Consulting,Consultant,1,2206,9,2,Santé,10
+1185,35,M,Marié,Consulting,Consultant,1,2376,4,4,Autre,2
+690,29,F,Marié,Commercial,Responsable commercial,2,5561,3,2,Santé,6
+1015,30,F,Marié,Consulting,Directeur de l’innovation,3,11416,8,2,Sciences de la vie,8
+1445,24,F,Marié,Commercial,Responsable commercial,2,4162,4,1,Santé,5
+2019,52,M,Divorcé,Commercial,Commercial,1,3482,29,4,Sciences de la vie,9
+182,39,F,Marié,Commercial,Responsable commercial,2,5902,4,4,Sciences de la vie,15
+1734,32,M,Célibataire,Commercial,Responsable commercial,2,6735,1,2,Sciences de la vie,0
+1349,41,F,Divorcé,Commercial,Responsable commercial,2,4103,1,3,Marketing,9
+307,38,M,Divorcé,Commercial,Responsable commercial,3,10609,3,3,Sciences de la vie,16
+920,43,F,Divorcé,Consulting,Directeur des opérations,2,4765,8,3,Sciences de la vie,1
+1572,53,F,Marié,Consulting,Directeur des opérations,3,10169,2,5,Études techniques,33
+874,44,M,Marié,Consulting,Consultant,1,2818,8,4,Sciences de la vie,3
+1974,31,F,Divorcé,Consulting,Consultant,1,1129,2,1,Santé,1
+1869,46,F,Marié,Commercial,Responsable commercial,3,7314,10,3,Sciences de la vie,8
+1306,45,F,Célibataire,Consulting,Responsable d’équipe,5,18061,25,3,Santé,0
+1191,56,F,Divorcé,Consulting,Responsable d’équipe,5,19943,4,4,Études techniques,5
+2041,38,F,Marié,Commercial,Responsable commercial,2,5343,10,2,Sciences de la vie,10
+1544,29,F,Marié,Consulting,Responsable comptes santé,2,9715,8,1,Autre,7
+1725,24,M,Divorcé,Consulting,Consultant,1,3907,29,1,Santé,6
+900,37,F,Marié,Commercial,Commercial,1,2973,21,2,Santé,5
+349,29,M,Divorcé,Commercial,Responsable commercial,2,6931,20,2,Marketing,3
+1839,18,F,Célibataire,Consulting,Consultant R&D,1,1514,14,3,Santé,0
+1661,49,F,Marié,Consulting,Responsable comptes santé,4,13966,6,1,Sciences de la vie,15
+103,46,M,Divorcé,Ressources humaines,Chargé RH,2,5021,5,2,Santé,4
+1682,36,M,Marié,Consulting,Responsable comptes santé,2,5347,26,4,Sciences de la vie,3
+843,43,M,Marié,Consulting,Directeur de l’innovation,4,17159,14,2,Sciences de la vie,4
+281,40,M,Marié,Consulting,Consultant,2,2741,19,2,Santé,7
+167,19,M,Célibataire,Commercial,Commercial,1,1675,22,1,Marketing,0
+1778,43,M,Célibataire,Ressources humaines,Chargé RH,1,3539,2,3,Sciences de la vie,9
+1299,29,F,Divorcé,Consulting,Consultant,1,3339,7,3,Études techniques,7
+1111,28,M,Divorcé,Consulting,Consultant,1,2596,1,3,Santé,1
+1257,36,M,Marié,Consulting,Consultant R&D,1,3692,3,3,Études techniques,11
+351,42,F,Divorcé,Consulting,Consultant,1,2593,2,3,Santé,9
+934,34,M,Divorcé,Consulting,Consultant,1,2008,10,3,Sciences de la vie,1
+511,22,F,Marié,Consulting,Consultant R&D,1,2244,11,3,Santé,2
+142,25,M,Célibataire,Commercial,Responsable commercial,2,5744,5,3,Marketing,6
+1321,30,F,Marié,Consulting,Responsable d’équipe,3,11916,17,4,Santé,9
+362,32,M,Célibataire,Consulting,Consultant,2,2176,2,1,Études techniques,6
+95,31,M,Célibataire,Consulting,Consultant R&D,1,2501,1,4,Santé,1
+1905,34,M,Marié,Consulting,Consultant R&D,1,2307,16,4,Études techniques,5
+1022,48,M,Célibataire,Consulting,Responsable comptes santé,2,4240,6,3,Sciences de la vie,2
+846,28,F,Marié,Commercial,Responsable commercial,2,4779,2,4,Marketing,8
+615,40,M,Divorcé,Commercial,Responsable commercial,3,10932,28,3,Autre,1
+894,42,F,Marié,Consulting,Consultant,2,5231,3,3,Sciences de la vie,5
+1784,31,F,Marié,Commercial,Responsable commercial,2,5468,29,4,Marketing,12
+529,37,F,Marié,Consulting,Consultant R&D,2,4449,25,5,Santé,13
+484,21,M,Célibataire,Commercial,Commercial,1,2610,9,2,Santé,3
+635,37,F,Marié,Consulting,Directeur des opérations,2,6447,1,4,Sciences de la vie,6
+461,38,M,Divorcé,Consulting,Directeur de l’innovation,3,11510,15,2,Sciences de la vie,11
+1809,37,M,Célibataire,Consulting,Directeur des opérations,2,4213,10,4,Santé,10
+178,36,M,Divorcé,Consulting,Directeur des opérations,2,4941,6,2,Santé,3
+1311,30,F,Marié,Consulting,Consultant,2,4627,6,3,Études techniques,9
+1996,31,M,Marié,Commercial,Commercial,1,3067,2,2,Sciences de la vie,2
+1399,25,M,Marié,Commercial,Responsable commercial,2,6232,18,1,Sciences de la vie,3
+74,35,M,Marié,Commercial,Responsable commercial,3,9069,18,5,Sciences de la vie,9
+959,19,M,Célibataire,Commercial,Commercial,1,2121,21,3,Autre,1
+1903,44,M,Marié,Consulting,Responsable comptes santé,2,5033,1,4,Sciences de la vie,2
+1818,26,F,Marié,Ressources humaines,Chargé RH,1,2148,20,2,Santé,5
+1160,31,M,Marié,Consulting,Consultant,1,2610,15,3,Santé,2
+785,47,F,Célibataire,Commercial,Responsable commercial,2,6397,27,2,Sciences de la vie,5
+1443,47,F,Marié,Consulting,Directeur de l’innovation,4,17169,2,4,Santé,20
+1245,54,F,Divorcé,Consulting,Directeur des opérations,3,10502,1,4,Sciences de la vie,5
+321,59,M,Marié,Ressources humaines,Chargé RH,1,2267,6,2,Santé,2
+671,44,M,Marié,Consulting,Responsable d’équipe,5,19513,3,4,Autre,2
+1504,28,M,Célibataire,Consulting,Consultant,1,2561,2,2,Santé,0
+630,52,M,Divorcé,Consulting,Consultant R&D,2,5577,6,2,Études techniques,10
+1192,29,F,Marié,Consulting,Consultant,1,3131,6,1,Santé,10
+817,33,M,Marié,Consulting,Directeur de l’innovation,3,11691,7,3,Santé,13
+1346,40,M,Célibataire,Consulting,Consultant R&D,2,4661,2,3,Sciences de la vie,9
+825,58,M,Célibataire,Consulting,Directeur de l’innovation,5,19246,2,4,Sciences de la vie,31
+1847,36,F,Marié,Consulting,Consultant R&D,2,6962,2,4,Autre,1
+1931,27,M,Marié,Consulting,Consultant R&D,1,2226,2,4,Études techniques,5
+1744,45,F,Marié,Ressources humaines,Chargé RH,3,9756,4,3,Sciences de la vie,5
+5,33,F,Marié,Consulting,Consultant R&D,1,2909,3,4,Sciences de la vie,8
+42,39,M,Marié,Commercial,Commercial,2,2086,5,3,Études techniques,1
+534,41,M,Marié,Commercial,Responsable commercial,3,8392,1,3,Marketing,10
+1513,29,F,Marié,Consulting,Consultant,1,3180,2,1,Sciences de la vie,3
+1430,31,F,Célibataire,Consulting,Directeur de l’innovation,4,16422,8,5,Sciences de la vie,3
+1635,45,F,Divorcé,Consulting,Directeur des opérations,2,5770,2,2,Autre,10
+308,31,M,Marié,Consulting,Directeur des opérations,2,4345,1,4,Santé,5
+1037,26,M,Célibataire,Commercial,Responsable commercial,2,4969,29,2,Santé,2
+1860,42,M,Célibataire,Consulting,Consultant,1,3968,8,3,Sciences de la vie,0
+1609,30,M,Marié,Consulting,Consultant R&D,1,2141,7,3,Santé,6
+1858,28,M,Divorcé,Ressources humaines,Chargé RH,1,2706,1,2,Sciences de la vie,3
+1639,35,M,Marié,Commercial,Responsable commercial,3,10306,10,3,Santé,13
+604,31,M,Célibataire,Commercial,Responsable commercial,2,6582,2,1,Sciences de la vie,6
+830,32,F,Marié,Consulting,Directeur des opérations,2,6162,4,3,Sciences de la vie,14
+464,35,M,Célibataire,Consulting,Directeur des opérations,3,8095,5,4,Études techniques,16
+1175,28,F,Marié,Consulting,Consultant,1,2515,12,1,Sciences de la vie,1
+1120,29,F,Divorcé,Consulting,Consultant R&D,1,2514,28,4,Sciences de la vie,7
+1545,33,M,Célibataire,Consulting,Directeur des opérations,2,4320,25,3,Sciences de la vie,5
+291,32,M,Marié,Commercial,Responsable commercial,3,10400,4,4,Santé,14
+631,32,M,Marié,Commercial,Responsable commercial,2,4707,11,4,Autre,4
+1233,60,M,Divorcé,Commercial,Responsable commercial,2,5220,7,4,Marketing,11
+758,23,M,Marié,Consulting,Consultant,1,2500,9,1,Santé,4
+54,27,F,Divorcé,Consulting,Consultant,1,2341,2,4,Sciences de la vie,1
+1554,35,F,Marié,Commercial,Commercial,1,2430,28,4,Sciences de la vie,5
+1939,32,F,Célibataire,Consulting,Consultant R&D,1,2432,5,2,Sciences de la vie,4
+1745,30,F,Célibataire,Consulting,Consultant R&D,1,4968,2,4,Études techniques,9
+312,29,F,Marié,Commercial,Responsable commercial,3,7918,1,1,Santé,11
+516,40,F,Divorcé,Commercial,Responsable commercial,2,5715,2,2,Marketing,5
+1182,35,M,Divorcé,Consulting,Directeur des opérations,3,10274,2,3,Sciences de la vie,7
+1588,39,M,Marié,Commercial,Responsable commercial,3,8237,6,3,Santé,7
+256,34,M,Marié,Consulting,Directeur des opérations,2,9547,2,1,Sciences de la vie,10
+1783,22,F,Marié,Consulting,Consultant,1,2398,8,1,Santé,1
+1360,58,F,Marié,Consulting,Directeur des opérations,3,10008,7,4,Santé,10
+926,22,F,Marié,Consulting,Directeur des opérations,2,4171,3,1,Sciences de la vie,3
+267,37,M,Marié,Consulting,Consultant R&D,1,3564,21,3,Sciences de la vie,8
+1885,37,M,Marié,Consulting,Consultant R&D,2,4284,7,4,Santé,5
+1883,29,M,Célibataire,Consulting,Consultant,1,2062,7,3,Sciences de la vie,3
+1833,31,F,Marié,Commercial,Responsable commercial,3,9637,7,4,Marketing,3
+2037,41,M,Divorcé,Commercial,Responsable commercial,2,8938,3,3,Sciences de la vie,5
+911,32,M,Célibataire,Consulting,Consultant,1,2795,25,4,Sciences de la vie,1
+1436,36,F,Marié,Commercial,Responsable commercial,2,5647,16,4,Marketing,3
+1844,29,M,Divorcé,Ressources humaines,Chargé RH,1,2335,13,3,Ressources humaines,2
+945,48,M,Marié,Consulting,Consultant R&D,1,2259,20,4,Santé,0
+1873,55,M,Marié,Consulting,Consultant R&D,1,2662,2,4,Études techniques,5
+1543,37,M,Marié,Consulting,Consultant R&D,2,4285,13,3,Santé,10
+164,26,F,Marié,Consulting,Consultant R&D,1,2368,6,3,Autre,5
+416,31,M,Marié,Commercial,Responsable commercial,2,6929,7,3,Études techniques,8
+1804,35,M,Divorcé,Consulting,Directeur des opérations,2,5762,2,2,Santé,7
+1280,46,F,Marié,Commercial,Responsable d’équipe,5,18789,4,2,Marketing,11
+505,55,F,Célibataire,Consulting,Responsable d’équipe,4,16659,2,3,Sciences de la vie,5
+731,41,M,Divorcé,Ressources humaines,Responsable d’équipe,5,19141,10,4,Ressources humaines,21
+747,30,M,Divorcé,Commercial,Responsable commercial,2,5304,27,5,Marketing,8
+1322,39,M,Célibataire,Consulting,Directeur des opérations,2,4534,18,2,Sciences de la vie,8
+300,29,M,Célibataire,Consulting,Consultant R&D,1,2058,1,3,Études techniques,6
+144,22,F,Célibataire,Consulting,Consultant,1,2871,15,3,Santé,0
+2045,36,F,Marié,Commercial,Responsable commercial,2,6652,11,4,Marketing,6
+298,41,F,Célibataire,Commercial,Responsable d’équipe,3,13591,6,3,Sciences de la vie,1
+1669,29,M,Divorcé,Commercial,Responsable commercial,2,4187,5,3,Santé,10
+950,38,F,Marié,Consulting,Directeur de l’innovation,3,13582,1,3,Études techniques,15
+33,32,F,Célibataire,Consulting,Consultant R&D,1,3919,16,1,Sciences de la vie,10
+1952,26,M,Célibataire,Consulting,Consultant,1,2867,1,3,Santé,7
+824,29,M,Marié,Consulting,Consultant R&D,1,2700,23,2,Sciences de la vie,10
+580,46,F,Marié,Commercial,Responsable commercial,3,9071,10,3,Marketing,3
+1675,38,F,Célibataire,Consulting,Consultant,1,2440,2,3,Santé,4
+35,42,M,Marié,Commercial,Responsable commercial,2,6825,8,4,Marketing,9
+1916,31,F,Divorcé,Consulting,Consultant,1,3978,4,3,Santé,2
+812,24,M,Divorcé,Consulting,Consultant,1,2694,9,3,Sciences de la vie,1
+1936,39,M,Marié,Consulting,Directeur des opérations,2,5151,9,2,Santé,10
+1624,18,F,Célibataire,Commercial,Commercial,1,1569,3,2,Santé,0
+1875,28,F,Marié,Commercial,Commercial,1,2856,3,3,Santé,1
+958,36,M,Célibataire,Consulting,Consultant,1,2519,2,4,Santé,11
+1501,55,M,Marié,Consulting,Responsable comptes santé,2,4035,4,4,Sciences de la vie,3
+1654,39,M,Marié,Consulting,Directeur des opérations,2,5295,12,3,Santé,5
+248,41,F,Célibataire,Commercial,Commercial,1,3140,20,2,Marketing,4
+847,34,M,Marié,Ressources humaines,Chargé RH,1,3737,3,2,Ressources humaines,3
+555,34,F,Divorcé,Commercial,Commercial,1,2351,6,2,Marketing,2
+337,31,M,Divorcé,Consulting,Directeur de l’innovation,3,13675,3,4,Santé,2
+110,34,M,Marié,Consulting,Directeur des opérations,2,4325,1,2,Santé,5
+1298,30,F,Célibataire,Consulting,Directeur des opérations,2,4695,9,2,Santé,8
+1771,33,M,Divorcé,Consulting,Consultant R&D,2,3055,4,3,Études techniques,9
+1374,34,F,Divorcé,Consulting,Consultant R&D,1,2029,26,1,Études techniques,5
+1577,34,M,Célibataire,Consulting,Consultant R&D,1,2972,7,4,Santé,1
+1092,40,M,Marié,Consulting,Responsable comptes santé,3,10322,20,4,Études techniques,11
+1558,29,M,Marié,Consulting,Consultant R&D,1,2451,9,3,Sciences de la vie,1
+618,26,M,Divorcé,Commercial,Responsable commercial,2,4306,29,2,Santé,0
+1976,42,M,Célibataire,Consulting,Consultant R&D,2,4332,23,2,Sciences de la vie,20
+399,31,F,Divorcé,Commercial,Commercial,1,2789,5,3,Marketing,2
+1606,50,M,Marié,Consulting,Responsable comptes santé,4,11245,20,5,Santé,30
+722,32,M,Célibataire,Commercial,Responsable commercial,2,5396,10,3,Marketing,10
+319,42,M,Marié,Consulting,Responsable d’équipe,5,19232,4,2,Études techniques,22
+1998,42,M,Divorcé,Consulting,Consultant R&D,2,5410,18,4,Sciences de la vie,4
+566,19,M,Célibataire,Ressources humaines,Chargé RH,1,2564,2,2,Études techniques,1
+1259,27,M,Divorcé,Consulting,Consultant R&D,1,2517,4,2,Sciences de la vie,5
+1482,30,M,Divorcé,Consulting,Consultant R&D,1,1274,7,3,Études techniques,1
+757,34,F,Célibataire,Consulting,Responsable comptes santé,2,6142,8,2,Santé,5
+1405,27,F,Célibataire,Consulting,Consultant R&D,1,2394,17,4,Sciences de la vie,8
+1333,44,M,Marié,Consulting,Consultant,1,2362,3,3,Sciences de la vie,3
+253,40,F,Marié,Consulting,Responsable d’équipe,5,19033,4,1,Santé,20
+226,50,F,Célibataire,Consulting,Responsable d’équipe,5,19926,11,3,Sciences de la vie,5
+1061,50,M,Marié,Consulting,Directeur de l’innovation,5,19237,2,4,Santé,8
+922,20,F,Célibataire,Commercial,Commercial,1,2044,2,3,Santé,2
+1541,34,M,Marié,Commercial,Commercial,1,2308,7,2,Études techniques,11
+1768,42,M,Divorcé,Consulting,Consultant,1,2766,12,3,Santé,5
+32,53,F,Divorcé,Consulting,Responsable d’équipe,5,19094,5,3,Autre,14
+857,36,M,Marié,Commercial,Responsable commercial,2,6201,1,2,Sciences de la vie,18
+376,47,M,Marié,Consulting,Responsable d’équipe,3,11849,29,4,Sciences de la vie,10
+868,37,M,Divorcé,Commercial,Responsable commercial,2,6334,16,4,Marketing,1
+243,19,M,Célibataire,Consulting,Consultant,1,1102,2,3,Sciences de la vie,1
+482,57,M,Marié,Consulting,Responsable comptes santé,2,6755,1,4,Santé,3
+1304,32,M,Marié,Commercial,Responsable commercial,2,6209,8,3,Santé,10
+30,21,M,Célibataire,Consulting,Consultant R&D,1,1232,15,2,Sciences de la vie,0
+1040,50,F,Marié,Commercial,Responsable commercial,2,6347,1,3,Sciences de la vie,18
+1757,49,F,Célibataire,Commercial,Responsable commercial,2,4507,11,4,Marketing,5
+577,35,M,Célibataire,Consulting,Consultant,1,4230,22,3,Sciences de la vie,5
+1109,42,M,Marié,Consulting,Responsable d’équipe,4,17665,2,2,Santé,22
+1947,28,M,Célibataire,Consulting,Consultant R&D,1,2144,16,3,Santé,5
+314,35,F,Célibataire,Commercial,Responsable commercial,3,8789,1,3,Marketing,10
+597,55,F,Célibataire,Commercial,Responsable d’équipe,4,16835,18,5,Sciences de la vie,10
+150,24,M,Marié,Consulting,Consultant,1,2774,18,1,Sciences de la vie,5
+793,29,F,Marié,Consulting,Responsable comptes santé,2,4335,27,3,Santé,8
+1583,38,F,Célibataire,Commercial,Responsable commercial,2,4198,16,3,Sciences de la vie,3
+2026,56,M,Divorcé,Consulting,Responsable comptes santé,2,6306,1,4,Sciences de la vie,13
+1496,44,M,Célibataire,Consulting,Directeur des opérations,3,10209,2,1,Santé,2
+1377,34,M,Marié,Consulting,Consultant,2,5429,29,3,Santé,8
+1775,53,F,Marié,Consulting,Directeur des opérations,4,12965,1,4,Santé,3
+2018,25,F,Divorcé,Commercial,Responsable commercial,2,4907,8,2,Autre,5
+56,27,M,Célibataire,Commercial,Responsable commercial,3,8726,8,3,Sciences de la vie,9
+1915,34,F,Marié,Commercial,Responsable commercial,2,8103,3,1,Santé,4
+1907,56,M,Célibataire,Consulting,Consultant,1,2587,24,2,Sciences de la vie,4
+106,55,M,Marié,Commercial,Responsable commercial,3,10239,1,2,Sciences de la vie,1
+1449,40,M,Divorcé,Consulting,Consultant,2,3975,9,4,Autre,8
+585,30,M,Célibataire,Commercial,Commercial,1,2983,7,1,Marketing,3
+601,40,F,Célibataire,Consulting,Directeur des opérations,4,13237,6,3,Sciences de la vie,20
+1779,34,F,Célibataire,Commercial,Responsable commercial,2,6029,3,2,Sciences de la vie,2
+217,22,M,Marié,Consulting,Consultant R&D,1,2323,19,1,Santé,2
+1215,50,F,Marié,Consulting,Responsable d’équipe,4,17856,2,3,Santé,2
+526,43,F,Divorcé,Consulting,Responsable comptes santé,2,4522,8,4,Autre,5
+544,45,M,Marié,Consulting,Consultant R&D,1,2654,10,2,Sciences de la vie,2
+1165,29,F,Marié,Commercial,Responsable commercial,3,7336,23,1,Sciences de la vie,11
+700,27,M,Célibataire,Consulting,Consultant R&D,1,2045,3,4,Santé,4
+1019,22,M,Marié,Consulting,Consultant,1,2451,8,1,Sciences de la vie,4
+2036,36,M,Divorcé,Commercial,Responsable commercial,2,5406,15,4,Marketing,15
+296,51,M,Marié,Consulting,Directeur de l’innovation,3,12490,8,4,Sciences de la vie,10
+85,36,M,Célibataire,Consulting,Directeur des opérations,2,6499,11,3,Sciences de la vie,6
+440,28,M,Marié,Consulting,Consultant R&D,1,3464,2,4,Santé,3
+1135,31,M,Marié,Commercial,Commercial,1,2791,20,3,Sciences de la vie,2
+781,25,F,Célibataire,Commercial,Responsable commercial,2,6180,26,1,Santé,6
+1428,30,F,Divorcé,Commercial,Responsable commercial,2,4779,7,4,Marketing,3
+1666,43,M,Marié,Consulting,Directeur de l’innovation,4,17603,15,2,Sciences de la vie,14
+1647,27,F,Marié,Consulting,Consultant R&D,1,3517,8,3,Santé,3
+159,30,M,Divorcé,Consulting,Consultant R&D,1,2613,23,3,Sciences de la vie,10
+1005,50,M,Marié,Consulting,Directeur des opérations,4,13973,24,3,Sciences de la vie,12
+1534,40,M,Célibataire,Consulting,Consultant,1,2018,9,4,Sciences de la vie,5
+1025,41,F,Célibataire,Consulting,Directeur des opérations,2,5003,7,2,Santé,2
+1928,29,M,Célibataire,Commercial,Commercial,1,1091,24,3,Études techniques,1
+1732,46,M,Divorcé,Commercial,Responsable commercial,3,10368,2,3,Sciences de la vie,10
+1478,34,M,Célibataire,Commercial,Responsable commercial,2,4759,3,3,Autre,13
+508,30,M,Marié,Commercial,Commercial,1,2476,2,1,Études techniques,1
+183,25,M,Marié,Commercial,Responsable commercial,2,8639,28,3,Sciences de la vie,2
+1985,40,F,Marié,Consulting,Consultant,2,6323,11,3,Études techniques,10
+23,53,F,Marié,Commercial,Responsable d’équipe,4,15427,2,4,Sciences de la vie,25
+844,27,M,Divorcé,Consulting,Directeur de l’innovation,3,12808,5,1,Études techniques,9
+1870,27,F,Marié,Consulting,Consultant R&D,1,4774,15,3,Sciences de la vie,7
+1007,46,M,Divorcé,Consulting,Directeur des opérations,3,10845,7,2,Santé,8
+1611,45,F,Célibataire,Consulting,Consultant,2,5769,5,5,Santé,10
+762,56,M,Marié,Consulting,Responsable comptes santé,4,11103,9,3,Santé,10
+426,31,M,Divorcé,Consulting,Consultant R&D,1,2695,2,4,Sciences de la vie,2
+1859,29,M,Divorcé,Consulting,Responsable comptes santé,2,6384,29,1,Sciences de la vie,7
+1696,34,M,Marié,Consulting,Consultant,2,3986,5,2,Santé,15
+1950,34,M,Célibataire,Commercial,Responsable commercial,3,9888,1,3,Marketing,14
+1523,44,M,Marié,Consulting,Directeur de l’innovation,4,16328,28,3,Sciences de la vie,20
+2022,39,M,Célibataire,Consulting,Responsable d’équipe,5,19431,9,3,Sciences de la vie,6
+1728,35,M,Marié,Consulting,Directeur des opérations,2,6883,27,4,Sciences de la vie,7
+425,45,M,Divorcé,Consulting,Consultant,3,5210,7,3,Sciences de la vie,24
+1735,23,F,Célibataire,Consulting,Consultant,1,3295,4,1,Santé,3
+1248,19,F,Célibataire,Consulting,Consultant R&D,1,1859,10,3,Santé,1
+224,27,M,Divorcé,Consulting,Consultant R&D,1,2566,3,3,Santé,1
+201,19,F,Célibataire,Consulting,Consultant,1,1483,3,1,Santé,1
+47,50,M,Marié,Commercial,Commercial,1,2683,3,2,Marketing,3
+1340,40,M,Divorcé,Consulting,Consultant R&D,1,3544,16,2,Sciences de la vie,4
+1687,38,F,Marié,Consulting,Consultant,1,3306,4,2,Santé,0
+679,32,F,Marié,Consulting,Consultant R&D,2,6322,9,4,Sciences de la vie,6
+1150,29,M,Marié,Consulting,Directeur des opérations,2,5056,8,1,Santé,10
+1195,45,F,Marié,Consulting,Consultant R&D,1,4477,7,3,Santé,3
+513,36,M,Marié,Commercial,Responsable commercial,3,7596,2,2,Santé,10
+1568,30,M,Marié,Commercial,Responsable commercial,3,9250,29,4,Études techniques,4
+133,37,M,Divorcé,Ressources humaines,Chargé RH,1,2073,6,4,Ressources humaines,3
+1535,34,M,Marié,Commercial,Responsable commercial,3,7083,1,3,Études techniques,10
+1240,25,M,Célibataire,Commercial,Responsable commercial,2,4950,10,4,Sciences de la vie,4
+381,35,F,Divorcé,Consulting,Responsable d’équipe,3,11996,22,3,Sciences de la vie,7
+1625,47,F,Marié,Ressources humaines,Responsable d’équipe,5,19658,26,4,Sciences de la vie,5
+1047,34,M,Divorcé,Commercial,Responsable commercial,2,9725,1,4,Marketing,15
+2048,40,M,Célibataire,Consulting,Consultant R&D,1,2809,2,4,Sciences de la vie,2
+1048,59,M,Marié,Commercial,Responsable d’équipe,3,11904,1,2,Études techniques,6
+1297,51,F,Célibataire,Consulting,Consultant,1,2838,6,2,Santé,7
+518,37,M,Célibataire,Consulting,Directeur des opérations,2,4197,10,4,Sciences de la vie,1
+875,42,M,Célibataire,Consulting,Consultant R&D,1,2515,2,1,Santé,2
+262,43,M,Divorcé,Consulting,Consultant R&D,1,2089,7,3,Santé,5
+412,28,M,Célibataire,Consulting,Responsable comptes santé,2,5661,16,2,Santé,8
+20,29,F,Divorcé,Consulting,Directeur des opérations,3,9980,21,4,Sciences de la vie,10
+663,43,M,Divorcé,Consulting,Consultant,2,5679,9,5,Santé,8
+1285,34,F,Divorcé,Consulting,Consultant,2,4444,19,3,Santé,11
+1260,29,M,Divorcé,Consulting,Responsable comptes santé,2,6623,7,3,Sciences de la vie,6
+1131,21,F,Célibataire,Consulting,Consultant R&D,1,2070,1,1,Études techniques,2
+104,30,M,Marié,Consulting,Consultant,2,5126,1,1,Sciences de la vie,10
+1967,31,M,Marié,Commercial,Responsable commercial,2,5617,26,4,Marketing,10
+206,45,M,Divorcé,Consulting,Consultant,2,2348,9,3,Sciences de la vie,17
+51,36,F,Marié,Consulting,Consultant R&D,1,3419,5,4,Sciences de la vie,1
+1043,39,F,Célibataire,Consulting,Directeur des opérations,3,10880,22,3,Santé,21
+1002,45,M,Marié,Consulting,Consultant,2,3633,23,2,Sciences de la vie,9
+91,59,F,Célibataire,Commercial,Responsable commercial,2,5473,1,1,Sciences de la vie,4
+590,34,F,Divorcé,Ressources humaines,Chargé RH,3,9950,23,3,Ressources humaines,3
+514,30,M,Célibataire,Consulting,Consultant R&D,1,2285,4,3,Études techniques,1
+277,34,M,Divorcé,Consulting,Consultant R&D,1,3815,10,4,Santé,5
+771,35,F,Divorcé,Consulting,Responsable comptes santé,2,5093,2,4,Sciences de la vie,1
+1096,55,M,Marié,Consulting,Directeur des opérations,3,10976,2,1,Sciences de la vie,3
+478,21,F,Célibataire,Commercial,Commercial,1,2174,1,1,Études techniques,3
+797,34,F,Célibataire,Consulting,Consultant R&D,1,3280,1,4,Sciences de la vie,4
+1314,46,F,Célibataire,Ressources humaines,Chargé RH,1,3423,1,2,Sciences de la vie,7
+2032,56,M,Marié,Consulting,Consultant,1,2339,7,2,Études techniques,10
+1691,48,F,Marié,Commercial,Commercial,1,2655,7,2,Santé,9
+1338,56,M,Célibataire,Ressources humaines,Responsable d’équipe,5,19717,8,4,Sciences de la vie,7
+1116,48,M,Célibataire,Consulting,Responsable d’équipe,4,16885,1,4,Santé,5
+438,31,M,Divorcé,Commercial,Responsable commercial,2,7547,7,3,Marketing,7
+1077,20,F,Célibataire,Commercial,Commercial,1,2323,9,3,Marketing,2
+787,55,M,Marié,Consulting,Responsable d’équipe,5,19859,2,3,Santé,5
+659,42,F,Marié,Consulting,Responsable comptes santé,2,4089,2,4,Sciences de la vie,10
+547,42,F,Divorcé,Consulting,Consultant R&D,2,4556,29,2,Sciences de la vie,5
+1466,48,M,Divorcé,Commercial,Responsable commercial,2,5486,7,3,Marketing,2
+429,39,M,Marié,Consulting,Responsable d’équipe,4,17068,10,1,Santé,21
+712,48,M,Marié,Commercial,Responsable commercial,2,8120,2,1,Marketing,2
+1484,49,M,Divorcé,Consulting,Responsable comptes santé,3,10466,7,4,Sciences de la vie,8
+916,28,M,Célibataire,Commercial,Responsable commercial,2,4908,5,4,Santé,4
+76,31,M,Divorcé,Consulting,Consultant,2,5915,7,4,Sciences de la vie,7
+228,30,F,Marié,Commercial,Responsable commercial,3,9419,5,3,Sciences de la vie,10
+730,53,M,Marié,Consulting,Directeur de l’innovation,4,14814,7,3,Sciences de la vie,5
+515,37,F,Divorcé,Consulting,Consultant,1,3034,14,3,Sciences de la vie,18
+1052,36,M,Divorcé,Consulting,Consultant,2,4834,15,3,Autre,1
+957,41,M,Célibataire,Consulting,Consultant,1,4721,6,3,Santé,18
+565,29,F,Marié,Consulting,Consultant R&D,1,2546,25,5,Études techniques,2
+1242,42,F,Marié,Consulting,Directeur de l’innovation,3,13191,26,5,Santé,1
+1772,41,M,Divorcé,Consulting,Consultant,1,2289,9,4,Sciences de la vie,5
+305,33,F,Marié,Consulting,Consultant R&D,1,2622,4,4,Santé,3
+1318,40,M,Célibataire,Commercial,Responsable commercial,3,9094,25,4,Marketing,5
+1066,40,M,Marié,Commercial,Responsable commercial,2,8396,26,3,Marketing,7
+855,33,M,Divorcé,Commercial,Responsable commercial,2,4037,1,3,Santé,9
+1945,35,M,Marié,Commercial,Responsable commercial,2,5561,18,4,Santé,5
+221,28,M,Marié,Consulting,Consultant R&D,1,2713,21,3,Santé,5
+1753,29,M,Célibataire,Consulting,Responsable comptes santé,2,6294,1,3,Sciences de la vie,3
+1599,43,M,Divorcé,Consulting,Consultant,1,4876,27,3,Études techniques,6
+252,33,F,Marié,Consulting,Consultant R&D,1,2756,14,3,Santé,8
+406,35,M,Marié,Commercial,Responsable commercial,3,8020,16,3,Marketing,11
+1113,50,M,Célibataire,Commercial,Responsable commercial,2,4728,1,4,Autre,0
+885,25,M,Marié,Commercial,Responsable commercial,2,4256,4,1,Marketing,5
+551,42,F,Marié,Consulting,Responsable comptes santé,2,4523,28,4,Études techniques,6
+888,24,M,Marié,Consulting,Consultant,1,3162,4,1,Sciences de la vie,5
+449,27,M,Marié,Commercial,Responsable commercial,2,6349,1,1,Marketing,5
+18,34,M,Divorcé,Consulting,Consultant,1,2661,19,2,Santé,2
+1514,28,M,Marié,Consulting,Directeur des opérations,2,6549,29,1,Sciences de la vie,8
+1084,30,M,Marié,Consulting,Directeur des opérations,2,9957,20,3,Autre,6
+865,32,F,Marié,Consulting,Consultant R&D,2,5175,8,2,Santé,5
+1966,32,M,Célibataire,Consulting,Directeur des opérations,2,9679,5,4,Sciences de la vie,1
+1439,25,M,Marié,Commercial,Commercial,1,4400,9,2,Sciences de la vie,3
+1389,31,M,Marié,Consulting,Directeur des opérations,2,6179,22,4,Santé,10
+682,53,F,Célibataire,Commercial,Responsable commercial,2,8381,1,1,Santé,14
+732,60,M,Célibataire,Commercial,Responsable commercial,2,5405,16,4,Marketing,2
+1286,28,M,Célibataire,Consulting,Consultant,1,2154,1,4,Santé,4
+2056,39,F,Marié,Commercial,Responsable commercial,4,12031,24,1,Marketing,20
+1055,34,F,Marié,Commercial,Commercial,1,2220,10,4,Sciences de la vie,1
+1421,29,F,Célibataire,Consulting,Responsable comptes santé,3,7553,14,1,Autre,8
+474,37,M,Divorcé,Consulting,Consultant R&D,2,5974,6,3,Santé,7
+1382,38,M,Divorcé,Consulting,Consultant R&D,1,2610,7,3,Sciences de la vie,4
+1997,38,M,Marié,Consulting,Directeur des opérations,2,5321,6,4,Sciences de la vie,8
+240,45,F,Divorcé,Commercial,Responsable commercial,2,5006,4,2,Sciences de la vie,5
+625,41,F,Marié,Commercial,Responsable d’équipe,4,16595,2,5,Sciences de la vie,18
+1403,27,F,Marié,Commercial,Responsable commercial,2,5769,10,3,Marketing,6
+933,27,F,Célibataire,Consulting,Consultant R&D,1,2318,4,3,Sciences de la vie,1
+1098,44,M,Marié,Ressources humaines,Chargé RH,3,10482,1,2,Santé,20
+1133,36,M,Célibataire,Consulting,Directeur des opérations,2,7779,18,4,Sciences de la vie,11
+653,31,M,Divorcé,Commercial,Responsable commercial,2,5460,6,4,Santé,7
+1301,28,M,Célibataire,Consulting,Consultant R&D,1,2080,1,3,Études techniques,3
+1224,30,M,Divorcé,Consulting,Consultant,2,3491,7,4,Sciences de la vie,10
+1156,18,M,Célibataire,Consulting,Consultant,1,1904,8,1,Santé,0
+783,45,M,Célibataire,Commercial,Commercial,2,6632,2,2,Études techniques,8
+686,26,F,Marié,Consulting,Consultant,1,2659,6,3,Sciences de la vie,3
+2034,41,F,Marié,Consulting,Directeur des opérations,4,13570,28,4,Sciences de la vie,20
+1243,35,F,Marié,Commercial,Responsable commercial,3,10377,8,2,Marketing,13
+132,44,M,Marié,Consulting,Consultant,2,2042,23,3,Santé,3
+1792,44,M,Divorcé,Consulting,Consultant R&D,1,2342,1,2,Santé,5
+620,35,F,Célibataire,Commercial,Responsable commercial,2,4859,1,3,Santé,5
+195,32,M,Divorcé,Commercial,Responsable commercial,2,4668,9,2,Santé,8
+1140,34,M,Célibataire,Consulting,Directeur des opérations,2,4033,2,2,Sciences de la vie,3
+1107,26,M,Divorcé,Consulting,Consultant,1,2377,21,3,Santé,1
+1480,42,F,Célibataire,Consulting,Consultant,1,3673,9,2,Santé,12
+1492,35,M,Marié,Commercial,Commercial,1,2404,7,1,Sciences de la vie,1
+1356,34,F,Célibataire,Commercial,Responsable commercial,2,6125,15,2,Santé,10
+1265,34,F,Marié,Consulting,Consultant R&D,1,2585,20,3,Études techniques,1
+2013,32,M,Marié,Commercial,Commercial,1,2269,1,4,Santé,2
+2052,35,F,Marié,Consulting,Consultant R&D,1,2977,1,4,Sciences de la vie,4
+1281,34,F,Célibataire,Commercial,Responsable commercial,2,4538,2,3,Marketing,3
+202,40,F,Divorcé,Consulting,Consultant R&D,2,5605,26,3,Santé,20
+208,29,M,Marié,Consulting,Directeur des opérations,2,4319,1,1,Études techniques,10
+304,36,M,Célibataire,Consulting,Consultant,2,5914,5,2,Sciences de la vie,13
+1203,22,M,Marié,Consulting,Consultant R&D,1,2853,3,4,Sciences de la vie,0
+1965,27,M,Célibataire,Commercial,Responsable commercial,2,4105,9,3,Marketing,7
+176,41,M,Divorcé,Commercial,Responsable commercial,3,8189,9,1,Sciences de la vie,9
+1012,18,M,Célibataire,Consulting,Consultant R&D,1,1051,5,2,Sciences de la vie,0
+1767,43,M,Marié,Consulting,Consultant R&D,1,2437,17,3,Études techniques,1
+1812,39,M,Divorcé,Commercial,Responsable commercial,2,4127,20,3,Sciences de la vie,2
+1756,33,F,Célibataire,Commercial,Responsable commercial,2,5147,2,3,Marketing,11
+517,42,F,Divorcé,Consulting,Consultant,1,2576,1,4,Sciences de la vie,5
+1618,39,M,Marié,Consulting,Directeur des opérations,2,5377,10,5,Santé,7
+1849,43,M,Marié,Commercial,Responsable commercial,2,5675,2,4,Sciences de la vie,7
+1970,33,M,Divorcé,Consulting,Responsable comptes santé,2,5968,7,2,Sciences de la vie,9
+880,35,F,Marié,Consulting,Directeur des opérations,3,10685,9,3,Sciences de la vie,17
+1489,34,F,Célibataire,Commercial,Responsable commercial,2,4599,24,4,Santé,15
+923,21,F,Célibataire,Consulting,Consultant R&D,1,2693,18,1,Autre,1
+1708,41,M,Célibataire,Commercial,Responsable commercial,3,9241,6,3,Marketing,10
+1468,40,M,Divorcé,Consulting,Directeur de l’innovation,3,13757,8,1,Santé,9
+161,56,F,Marié,Consulting,Consultant R&D,1,4963,14,4,Sciences de la vie,5
+1836,26,M,Célibataire,Commercial,Responsable commercial,2,4684,10,3,Santé,5
+1580,34,M,Marié,Consulting,Consultant R&D,2,5484,1,4,Sciences de la vie,2
+275,49,M,Divorcé,Consulting,Directeur des opérations,2,6804,18,4,Sciences de la vie,7
+1651,36,F,Marié,Consulting,Responsable comptes santé,3,8008,5,4,Sciences de la vie,3
+1415,25,M,Marié,Consulting,Consultant,1,3229,1,3,Études techniques,3
+1590,29,M,Divorcé,Consulting,Responsable comptes santé,2,8853,2,1,Sciences de la vie,6
+1453,31,M,Divorcé,Commercial,Responsable commercial,3,10793,8,2,Sciences de la vie,13
+836,42,M,Marié,Consulting,Directeur des opérations,2,4434,29,3,Sciences de la vie,9
+878,36,M,Marié,Ressources humaines,Chargé RH,1,2342,8,3,Sciences de la vie,5
+436,32,F,Marié,Commercial,Responsable commercial,2,5228,8,2,Études techniques,13
+1106,25,M,Marié,Consulting,Consultant,1,3691,4,1,Études techniques,7
+680,30,F,Divorcé,Consulting,Consultant R&D,1,2083,3,3,Santé,1
+112,56,M,Célibataire,Consulting,Directeur des opérations,3,7260,7,3,Sciences de la vie,6
+893,38,M,Marié,Commercial,Commercial,1,2899,9,3,Marketing,2
+1736,31,F,Célibataire,Consulting,Directeur des opérations,2,5238,24,1,Études techniques,5
+707,25,M,Marié,Commercial,Responsable commercial,2,4851,8,3,Sciences de la vie,3
+644,50,M,Marié,Ressources humaines,Responsable d’équipe,5,18200,3,3,Santé,32
+481,36,M,Marié,Commercial,Responsable commercial,3,9699,3,4,Santé,13
+1638,38,F,Marié,Consulting,Directeur des opérations,3,7756,2,2,Santé,5
+1128,40,M,Célibataire,Consulting,Directeur de l’innovation,5,19626,14,3,Santé,20
+171,43,F,Célibataire,Consulting,Consultant R&D,1,4739,28,3,Santé,3
+1324,31,F,Divorcé,Commercial,Responsable commercial,3,9852,2,4,Sciences de la vie,10
+1102,28,M,Divorcé,Consulting,Consultant,1,2207,15,2,Sciences de la vie,4
+21,32,M,Divorcé,Consulting,Consultant R&D,1,3298,5,2,Sciences de la vie,6
+153,34,F,Célibataire,Consulting,Responsable d’équipe,3,11631,5,3,Santé,11
+1459,31,F,Célibataire,Consulting,Directeur des opérations,3,7446,1,5,Sciences de la vie,10
+1733,36,M,Divorcé,Commercial,Responsable commercial,2,6134,13,5,Marketing,2
+125,32,M,Célibataire,Commercial,Responsable commercial,2,5010,6,4,Santé,11
+1591,50,M,Marié,Commercial,Responsable d’équipe,5,19331,9,3,Marketing,1
+550,46,F,Divorcé,Consulting,Directeur des opérations,2,4810,18,3,Santé,10
+1073,36,F,Célibataire,Consulting,Directeur des opérations,3,8858,12,5,Santé,14
+500,51,F,Marié,Commercial,Responsable commercial,2,4936,14,2,Sciences de la vie,7
+495,29,M,Célibataire,Consulting,Consultant R&D,1,2201,23,3,Sciences de la vie,3
+460,37,M,Divorcé,Consulting,Directeur des opérations,2,6347,5,2,Santé,6
+602,39,F,Marié,Consulting,Consultant,1,3755,8,1,Sciences de la vie,8
+1425,36,F,Célibataire,Commercial,Responsable commercial,2,9278,3,4,Marketing,5
+1125,38,M,Célibataire,Commercial,Responsable commercial,3,7351,2,2,Marketing,1
+924,36,M,Marié,Consulting,Responsable comptes santé,2,6586,14,1,Sciences de la vie,16
+1557,48,F,Divorcé,Commercial,Responsable commercial,2,6439,16,4,Sciences de la vie,8
+859,32,M,Divorcé,Commercial,Responsable commercial,2,4403,13,4,Sciences de la vie,5
+355,31,M,Célibataire,Consulting,Consultant,1,3479,29,2,Santé,5
+2060,26,F,Célibataire,Commercial,Commercial,1,2966,5,3,Autre,4
+335,40,M,Divorcé,Consulting,Consultant R&D,2,3319,24,2,Études techniques,9
+199,41,M,Divorcé,Consulting,Responsable d’équipe,4,17181,10,3,Sciences de la vie,7
+394,26,M,Divorcé,Consulting,Consultant,1,2373,16,4,Santé,3
+1279,21,F,Célibataire,Consulting,Consultant,1,2625,10,2,Sciences de la vie,2
+65,28,M,Célibataire,Consulting,Consultant,1,3441,5,4,Études techniques,2
+1999,41,M,Marié,Consulting,Consultant R&D,1,2782,1,3,Sciences de la vie,5
+261,35,M,Marié,Consulting,Directeur des opérations,2,5916,23,2,Sciences de la vie,1
+1126,43,F,Marié,Consulting,Directeur des opérations,3,10820,27,3,Sciences de la vie,8
+264,45,M,Marié,Consulting,Responsable d’équipe,4,16792,2,2,Santé,20
+396,49,F,Célibataire,Consulting,Directeur de l’innovation,5,18665,10,4,Sciences de la vie,3
+378,37,M,Marié,Commercial,Responsable commercial,2,6502,6,4,Santé,5
+389,55,M,Marié,Consulting,Consultant,2,5415,20,2,Études techniques,10
+1158,41,M,Marié,Consulting,Consultant,1,4766,12,4,Sciences de la vie,1
+721,39,F,Célibataire,Consulting,Responsable comptes santé,2,4553,2,4,Études techniques,20
+1206,44,M,Célibataire,Consulting,Consultant R&D,1,2290,17,3,Sciences de la vie,0
+1678,41,M,Célibataire,Commercial,Responsable commercial,3,7082,23,2,Sciences de la vie,2
+699,36,M,Divorcé,Consulting,Directeur des opérations,2,8847,9,2,Santé,3
+927,41,F,Divorcé,Consulting,Consultant,1,2778,2,4,Sciences de la vie,7
+1704,35,M,Célibataire,Consulting,Consultant R&D,1,4930,2,4,Santé,5
+742,36,F,Marié,Consulting,Directeur de l’innovation,3,11713,8,3,Sciences de la vie,8
+62,46,M,Célibataire,Commercial,Responsable commercial,2,5772,5,4,Marketing,9
+352,40,M,Divorcé,Consulting,Directeur de l’innovation,5,19436,2,2,Santé,21
+1085,41,F,Marié,Consulting,Consultant R&D,1,3376,7,2,Études techniques,10
+26,24,F,Divorcé,Consulting,Directeur des opérations,2,4011,11,2,Autre,4
+1850,27,F,Célibataire,Consulting,Consultant,1,2379,5,2,Sciences de la vie,5
+784,23,M,Célibataire,Consulting,Consultant R&D,1,3505,10,1,Santé,2
+1692,32,M,Célibataire,Consulting,Consultant,1,1393,2,4,Sciences de la vie,1
+1548,40,M,Marié,Commercial,Responsable commercial,2,5473,9,2,Santé,8
+390,26,M,Marié,Consulting,Responsable comptes santé,2,4741,11,2,Santé,5
+872,22,M,Marié,Consulting,Directeur des opérations,2,4775,1,2,Sciences de la vie,2
+1373,56,M,Marié,Consulting,Directeur des opérations,4,13402,23,3,Sciences de la vie,19
+1671,32,M,Divorcé,Consulting,Consultant R&D,2,5470,2,3,Santé,9
+1962,35,F,Marié,Commercial,Responsable commercial,2,5204,7,4,Sciences de la vie,10
+1220,33,F,Marié,Commercial,Responsable commercial,2,4539,25,3,Santé,10
+1727,46,M,Célibataire,Consulting,Responsable comptes santé,2,5562,13,4,Sciences de la vie,10
+1045,45,F,Marié,Commercial,Responsable d’équipe,4,17650,11,2,Sciences de la vie,9
+430,43,F,Célibataire,Consulting,Consultant,1,2455,10,4,Sciences de la vie,8
+1038,52,F,Marié,Commercial,Responsable d’équipe,5,19845,2,1,Marketing,32
+581,31,M,Divorcé,Consulting,Directeur des opérations,3,10648,9,1,Sciences de la vie,13
+75,35,F,Marié,Consulting,Consultant,1,4014,23,4,Santé,2
+2057,31,M,Célibataire,Consulting,Directeur des opérations,2,9936,5,3,Santé,9
+1520,54,F,Divorcé,Consulting,Responsable d’équipe,4,16032,11,4,Santé,14
+391,37,F,Célibataire,Consulting,Consultant R&D,1,2115,1,3,Sciences de la vie,17
+705,23,M,Marié,Consulting,Consultant R&D,1,2819,4,3,Santé,3
+134,32,M,Célibataire,Consulting,Consultant R&D,1,2956,1,1,Sciences de la vie,1
+1379,31,F,Célibataire,Commercial,Commercial,1,2785,2,3,Sciences de la vie,1
+2021,21,M,Célibataire,Commercial,Commercial,1,2380,5,1,Santé,2
+1973,55,M,Marié,Ressources humaines,Responsable d’équipe,5,19636,26,4,Ressources humaines,10
+1856,47,F,Célibataire,Consulting,Consultant,1,2105,9,4,Sciences de la vie,2
+966,32,F,Marié,Consulting,Directeur des opérations,2,6725,3,4,Santé,8
+193,38,F,Célibataire,Consulting,Consultant R&D,2,4317,3,5,Études techniques,3
+1119,38,M,Divorcé,Commercial,Responsable commercial,3,8740,10,4,Marketing,8
+469,29,M,Marié,Commercial,Responsable commercial,2,4649,2,3,Sciences de la vie,4
+692,33,M,Divorcé,Consulting,Responsable comptes santé,2,7725,6,3,Sciences de la vie,13
+1202,29,F,Marié,Consulting,Consultant R&D,1,2168,15,1,Sciences de la vie,5
+94,29,M,Marié,Consulting,Consultant R&D,1,2703,2,3,Sciences de la vie,5
+823,36,F,Marié,Consulting,Directeur des opérations,2,5228,1,3,Autre,9
+723,50,M,Marié,Commercial,Responsable commercial,2,6796,8,2,Études techniques,4
+141,50,F,Marié,Consulting,Directeur de l’innovation,5,18172,1,3,Sciences de la vie,8
+816,29,F,Marié,Consulting,Consultant,1,2319,1,2,Sciences de la vie,1
+154,36,F,Marié,Commercial,Responsable commercial,3,9738,11,2,Études techniques,9
+1394,37,M,Marié,Consulting,Consultant R&D,1,2996,4,1,Sciences de la vie,6
+1163,34,F,Marié,Commercial,Responsable commercial,2,5714,9,1,Sciences de la vie,6
+1256,49,M,Marié,Consulting,Responsable d’équipe,5,18711,4,2,Santé,1
+2040,35,F,Célibataire,Ressources humaines,Chargé RH,3,8837,26,4,Sciences de la vie,9
+1621,35,M,Marié,Consulting,Consultant R&D,2,5208,18,5,Sciences de la vie,16
+450,54,F,Célibataire,Consulting,Consultant R&D,2,4869,20,4,Sciences de la vie,4
+1924,33,M,Célibataire,Commercial,Responsable commercial,2,5487,10,4,Marketing,10
+689,37,M,Marié,Consulting,Directeur des opérations,3,9434,3,3,Autre,10
+1068,26,F,Divorcé,Consulting,Consultant R&D,1,2007,1,1,Santé,5
+1464,31,M,Marié,Consulting,Consultant,1,3722,2,3,Sciences de la vie,2
+1419,29,M,Célibataire,Ressources humaines,Chargé RH,3,7988,17,3,Autre,10
+1929,39,F,Marié,Commercial,Responsable commercial,2,5736,21,4,Sciences de la vie,3
+38,46,F,Célibataire,Commercial,Responsable d’équipe,5,18947,2,4,Marketing,2
+1697,60,M,Divorcé,Consulting,Responsable comptes santé,3,10883,1,4,Santé,1
+452,45,M,Marié,Consulting,Consultant R&D,2,3697,8,4,Autre,10
+2031,42,M,Marié,Consulting,Responsable d’équipe,5,18880,2,3,Sciences de la vie,22
+666,34,F,Divorcé,Commercial,Commercial,1,2579,14,3,Études techniques,8
+1987,25,F,Marié,Ressources humaines,Chargé RH,1,2187,2,3,Ressources humaines,2
+1499,30,M,Divorcé,Ressources humaines,Chargé RH,1,2064,1,3,Sciences de la vie,5
+98,31,F,Célibataire,Consulting,Directeur des opérations,2,4424,8,4,Sciences de la vie,11
+445,39,F,Marié,Commercial,Responsable commercial,2,5238,3,2,Santé,1
+1062,37,F,Célibataire,Consulting,Responsable comptes santé,2,4107,3,3,Autre,4
+1231,42,M,Marié,Ressources humaines,Chargé RH,2,6272,2,5,Santé,4
+477,42,M,Célibataire,Consulting,Responsable comptes santé,2,6781,2,4,Autre,1
+177,26,F,Marié,Ressources humaines,Chargé RH,1,2942,25,1,Sciences de la vie,8
+465,23,M,Divorcé,Consulting,Consultant R&D,1,2904,26,1,Sciences de la vie,4
+292,30,M,Célibataire,Consulting,Directeur des opérations,3,8474,1,1,Sciences de la vie,11
+683,34,M,Marié,Consulting,Consultant R&D,1,2691,1,5,Sciences de la vie,10
+867,52,F,Marié,Consulting,Directeur des opérations,4,13826,25,4,Santé,9
+1716,47,M,Marié,Commercial,Responsable commercial,4,12936,9,3,Sciences de la vie,23
+991,31,M,Célibataire,Consulting,Consultant R&D,1,2321,9,2,Santé,3
+949,36,M,Célibataire,Consulting,Consultant R&D,1,4678,7,4,Autre,6
+996,45,F,Divorcé,Consulting,Consultant,1,2270,1,4,Santé,5
+1799,28,M,Marié,Consulting,Consultant R&D,1,2044,1,3,Sciences de la vie,5
+468,42,F,Célibataire,Consulting,Directeur de l’innovation,4,15992,23,5,Sciences de la vie,1
+1935,56,F,Marié,Commercial,Responsable commercial,2,5380,11,5,Marketing,0
+494,21,F,Célibataire,Commercial,Commercial,1,2716,12,3,Sciences de la vie,1
+316,52,F,Célibataire,Consulting,Consultant,1,3212,2,3,Sciences de la vie,2
+1786,51,F,Marié,Consulting,Responsable d’équipe,3,13116,3,3,Études techniques,2
+1607,32,F,Marié,Consulting,Consultant R&D,1,3312,5,4,Autre,3
+904,37,M,Célibataire,Commercial,Responsable commercial,3,7642,19,2,Santé,10
+1749,31,M,Marié,Commercial,Responsable commercial,2,8346,5,3,Études techniques,5
+1648,27,M,Célibataire,Consulting,Consultant R&D,1,2580,2,3,Santé,4
+611,29,M,Divorcé,Consulting,Directeur des opérations,2,4262,19,3,Études techniques,3
+1506,28,M,Divorcé,Consulting,Consultant R&D,1,1563,1,3,Sciences de la vie,1
+1721,31,M,Marié,Consulting,Consultant,1,3477,2,4,Sciences de la vie,5
+1592,23,M,Marié,Consulting,Consultant R&D,1,2073,10,3,Études techniques,2
+194,30,F,Célibataire,Consulting,Consultant R&D,1,2632,18,3,Sciences de la vie,5
+1420,49,M,Célibataire,Consulting,Consultant,2,4284,28,2,Sciences de la vie,4
+8,32,M,Célibataire,Consulting,Consultant,1,3068,2,2,Sciences de la vie,7
+1431,34,M,Divorcé,Consulting,Consultant R&D,1,2996,1,4,Autre,4
+442,31,F,Marié,Consulting,Directeur des opérations,3,8943,7,2,Sciences de la vie,10
+260,27,F,Célibataire,Consulting,Consultant R&D,1,2279,9,3,Santé,7
+72,26,F,Marié,Commercial,Responsable commercial,2,4157,23,3,Marketing,2
+746,47,F,Divorcé,Commercial,Responsable commercial,4,13770,3,3,Santé,22
+1100,35,M,Célibataire,Commercial,Responsable commercial,3,9582,4,3,Études techniques,8
+2003,35,M,Marié,Consulting,Consultant,1,2660,11,4,Santé,2
+903,47,F,Marié,Commercial,Responsable commercial,2,4537,2,2,Marketing,7
+1099,33,M,Divorcé,Consulting,Responsable comptes santé,3,7119,5,3,Sciences de la vie,3
+1446,32,M,Marié,Commercial,Responsable commercial,2,9204,7,5,Marketing,4
+1291,35,M,Marié,Consulting,Consultant R&D,1,3506,6,1,Sciences de la vie,3
+1036,38,M,Célibataire,Commercial,Responsable commercial,2,6861,3,4,Sciences de la vie,1
+827,42,F,Marié,Consulting,Directeur des opérations,2,6062,1,2,Sciences de la vie,4
+1167,42,M,Célibataire,Commercial,Responsable commercial,4,13758,12,3,Sciences de la vie,21
+1551,24,M,Divorcé,Consulting,Consultant,1,2296,21,2,Études techniques,1
+408,51,M,Divorcé,Consulting,Directeur des opérations,2,5482,2,3,Santé,4
+975,35,F,Marié,Commercial,Responsable commercial,2,4601,18,3,Santé,5
+549,60,F,Marié,Consulting,Responsable d’équipe,5,19566,7,3,Sciences de la vie,29
+1103,34,M,Célibataire,Consulting,Responsable comptes santé,2,7756,3,1,Sciences de la vie,6
+1613,31,M,Célibataire,Commercial,Responsable commercial,2,5332,2,4,Autre,5
+1372,55,M,Célibataire,Commercial,Responsable commercial,4,13695,13,4,Marketing,19
+1617,49,F,Marié,Consulting,Consultant,1,3211,25,4,Sciences de la vie,9
+342,37,M,Divorcé,Consulting,Directeur des opérations,3,10048,10,3,Santé,1
+197,30,F,Divorcé,Consulting,Consultant R&D,1,3204,5,3,Études techniques,3
+1670,33,M,Divorcé,Commercial,Responsable commercial,2,5505,2,4,Santé,6
+1890,36,M,Célibataire,Ressources humaines,Chargé RH,2,3886,2,1,Ressources humaines,10
+1944,27,F,Marié,Ressources humaines,Chargé RH,1,2863,22,3,Ressources humaines,1
+573,60,F,Marié,Commercial,Responsable commercial,3,10266,28,3,Marketing,18
+536,28,M,Divorcé,Consulting,Consultant,2,4558,17,2,Santé,10
+205,53,M,Marié,Commercial,Commercial,2,2306,6,2,Marketing,7
+649,34,M,Marié,Consulting,Consultant R&D,1,3622,1,2,Sciences de la vie,6
+1352,51,M,Divorcé,Ressources humaines,Responsable d’équipe,4,14026,5,3,Sciences de la vie,33
+100,35,M,Célibataire,Commercial,Responsable commercial,2,4312,1,4,Marketing,15
+1922,45,M,Célibataire,Consulting,Responsable comptes santé,2,5399,1,4,Santé,4
+510,26,M,Célibataire,Consulting,Consultant R&D,1,3102,3,1,Études techniques,6
+423,31,M,Marié,Consulting,Consultant R&D,1,4821,5,4,Études techniques,5
+1397,39,M,Marié,Consulting,Responsable comptes santé,3,10920,25,2,Sciences de la vie,6
+1138,49,M,Marié,Commercial,Responsable commercial,4,13120,8,4,Études techniques,9
+982,30,M,Divorcé,Commercial,Responsable commercial,3,7264,8,2,Autre,8
+1596,35,M,Marié,Consulting,Consultant,2,3407,28,3,Sciences de la vie,10
+447,47,M,Marié,Consulting,Directeur de l’innovation,5,18300,5,5,Sciences de la vie,3
+1295,44,F,Marié,Consulting,Responsable comptes santé,3,7978,15,3,Santé,10
+53,35,M,Divorcé,Consulting,Consultant,1,1951,4,2,Autre,1
+350,25,F,Marié,Consulting,Directeur des opérations,2,4898,1,3,Sciences de la vie,4
+247,34,F,Célibataire,Consulting,Consultant R&D,1,2311,27,2,Santé,3
+433,52,M,Marié,Consulting,Consultant R&D,2,4941,8,4,Santé,8
+61,37,M,Marié,Consulting,Consultant R&D,1,3022,19,2,Sciences de la vie,1
+1044,33,F,Célibataire,Commercial,Commercial,1,2342,8,1,Sciences de la vie,2
+1864,27,F,Marié,Commercial,Commercial,2,3540,23,1,Santé,9
+329,52,M,Célibataire,Commercial,Responsable d’équipe,5,19068,2,4,Sciences de la vie,33
+2035,34,F,Marié,Commercial,Responsable commercial,2,6712,28,3,Marketing,8
+1435,36,M,Célibataire,Consulting,Consultant,2,5810,4,4,Sciences de la vie,10
+1562,30,M,Marié,Commercial,Responsable commercial,2,9714,1,3,Sciences de la vie,10
+939,33,M,Célibataire,Consulting,Consultant R&D,1,2799,1,4,Autre,3
+90,36,M,Marié,Consulting,Consultant R&D,1,3388,9,3,Santé,1
+1263,48,M,Célibataire,Consulting,Directeur de l’innovation,5,18265,1,3,Sciences de la vie,1
+1766,38,M,Marié,Consulting,Responsable comptes santé,2,5811,18,3,Santé,1
+1162,27,M,Marié,Consulting,Consultant R&D,1,2539,6,3,Sciences de la vie,4
+1250,54,M,Marié,Consulting,Directeur de l’innovation,4,17779,3,3,Sciences de la vie,10
+113,23,M,Divorcé,Commercial,Commercial,1,2322,2,1,Études techniques,0
+2000,47,F,Marié,Consulting,Directeur de l’innovation,3,11957,1,1,Santé,13
+643,24,M,Marié,Consulting,Consultant,1,2127,17,2,Autre,1
+641,26,M,Marié,Commercial,Responsable commercial,2,6272,28,2,Marketing,5
+405,18,M,Célibataire,Consulting,Consultant,1,1420,3,3,Sciences de la vie,0
+192,45,M,Célibataire,Consulting,Consultant R&D,1,3452,29,3,Santé,6
+1226,20,M,Célibataire,Commercial,Commercial,1,2678,21,3,Marketing,2
+1681,33,F,Divorcé,Commercial,Responsable commercial,2,5368,16,3,Sciences de la vie,6
+1049,45,M,Célibataire,Ressources humaines,Chargé RH,1,2177,24,4,Santé,6
+36,44,F,Marié,Consulting,Responsable comptes santé,3,10248,7,4,Santé,22
+10,59,F,Marié,Consulting,Consultant,1,2670,3,3,Santé,1
+652,35,M,Célibataire,Consulting,Consultant,2,3681,25,2,Autre,3
+1527,46,F,Marié,Commercial,Responsable d’équipe,4,16606,3,3,Sciences de la vie,13
+1460,45,M,Divorcé,Consulting,Responsable comptes santé,3,10851,20,3,Santé,7
+499,49,M,Célibataire,Consulting,Responsable comptes santé,3,10965,7,3,Autre,5
+1479,30,M,Marié,Commercial,Responsable commercial,2,5301,16,1,Sciences de la vie,2
+1368,18,F,Célibataire,Consulting,Consultant,1,1611,1,3,Sciences de la vie,0
+592,36,M,Célibataire,Commercial,Responsable commercial,3,9980,10,4,Santé,10
+1380,35,F,Marié,Commercial,Responsable commercial,2,4614,18,4,Marketing,4
+800,27,M,Marié,Commercial,Responsable commercial,2,4342,8,1,Marketing,4
+1823,34,M,Marié,Commercial,Responsable commercial,2,6799,8,2,Études techniques,10
+2065,49,M,Marié,Commercial,Responsable commercial,2,5390,2,3,Santé,9
+1989,30,M,Marié,Consulting,Consultant,1,3748,1,2,Santé,12
+1198,20,M,Célibataire,Consulting,Consultant,1,3033,3,3,Sciences de la vie,2
+455,29,M,Célibataire,Consulting,Consultant,1,3983,9,5,Autre,3

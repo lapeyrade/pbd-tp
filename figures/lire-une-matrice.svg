@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="278" viewBox="0 0 840 278" role="img" aria-labelledby="titre texte">
+<title id="titre">Lire une colonne et construire un masque</title>
+<desc id="texte">Dans un tableau de trois lignes, la première colonne vaut 2, 3, 4. Le test au moins 3 donne False, True, True.</desc>
+<path d="M0 0H840V278H0Z" fill="#ffffff"/>
+<g font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+<text x="30" y="43" fill="#16364b" font-size="25" font-weight="700" text-anchor="start">Lire une colonne et construire un masque</text>
+<text x="32" y="91" fill="#166d66" font-size="18" font-weight="700" text-anchor="start">notes</text>
+<text x="330" y="91" fill="#166d66" font-size="18" font-weight="700" text-anchor="start">notes[:, 0]</text>
+<text x="580" y="91" fill="#166d66" font-size="18" font-weight="700" text-anchor="start">première colonne ≥ 3</text>
+<rect x="50" y="112" width="105" height="109" fill="#e3f1ed"/>
+<text x="102" y="131" fill="#166d66" font-size="14" font-weight="700" text-anchor="middle">col. 0</text>
+<text x="210" y="131" fill="#526b78" font-size="14" font-weight="400" text-anchor="middle">col. 1</text>
+<text x="102" y="157" fill="#166d66" font-size="18" font-weight="700" text-anchor="middle">2</text>
+<text x="210" y="157" fill="#16364b" font-size="18" font-weight="400" text-anchor="middle">4</text>
+<text x="371" y="157" fill="#16364b" font-size="18" font-weight="700" text-anchor="middle">2</text>
+<text x="625" y="157" fill="#526b78" font-size="18" font-weight="700" text-anchor="start">False</text>
+<text x="102" y="183" fill="#166d66" font-size="18" font-weight="700" text-anchor="middle">3</text>
+<text x="210" y="183" fill="#16364b" font-size="18" font-weight="400" text-anchor="middle">2</text>
+<text x="371" y="183" fill="#16364b" font-size="18" font-weight="700" text-anchor="middle">3</text>
+<text x="625" y="183" fill="#166d66" font-size="18" font-weight="700" text-anchor="start">True</text>
+<text x="102" y="209" fill="#166d66" font-size="18" font-weight="700" text-anchor="middle">4</text>
+<text x="210" y="209" fill="#16364b" font-size="18" font-weight="400" text-anchor="middle">3</text>
+<text x="371" y="209" fill="#16364b" font-size="18" font-weight="700" text-anchor="middle">4</text>
+<text x="625" y="209" fill="#166d66" font-size="18" font-weight="700" text-anchor="start">True</text>
+<path d="M282 180H322 M315 174L322 180L315 186" fill="none" stroke="#166d66" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M463 180H523 M516 174L523 180L516 186" fill="none" stroke="#166d66" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="32" y="251" fill="#526b78" font-size="16" font-weight="400" text-anchor="start"> : prend toutes les lignes. 0 désigne la première colonne.</text>
+<text x="580" y="251" fill="#166d66" font-size="16" font-weight="700" text-anchor="start">2 dossiers sur 3</text>
+</g>
+</svg>
